@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
           integrity="sha384-Ay26V7L8bsJTsX9Sxclnvsn+hkdiwRnrjZJXqKmkIDobPgIIWBOVguEcQQLDuhfN" crossorigin="anonymous">
     <!-- ESTILOS -->
-    <link rel="stylesheet" href="css/styles.css?v=30">
+    <link rel="stylesheet" href="css/styles.css?v=31">
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
@@ -297,43 +297,83 @@
 
                 <!-- EM DESENVOLVIMENTO -->
                 <h3 class="subtitulo reveal">Em desenvolvimento</h3>
-                <article class="projeto-compacto waca reveal" aria-labelledby="waca-titulo">
-                    <img src="img/logos-projetos/waca-logo.svg" alt="" class="waca-logo" width="52" height="52" loading="lazy">
-                    <div class="waca-corpo">
-                        <div class="projeto-titulo">
-                            <h4 class="projeto-nome" id="waca-titulo">Waca — Backend C#/.NET</h4>
-                            <span class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</span>
-                        </div>
-                        <p>Projeto autoral para aprender engenharia de backend construindo um sistema de gestão de vaquinhas. O foco é transformar regras de negócio em código testável, com persistência e autenticação.</p>
-                        <ul class="waca-evidencias" aria-label="Implementações verificáveis do Waca">
-                            <li>
-                                <strong><i class="bi bi-diagram-3" aria-hidden="true"></i> Domínio e casos de uso</strong>
-                                <span>Camadas separadas e operações para criar e listar vaquinhas do organizador autenticado.</span>
-                            </li>
-                            <li>
-                                <strong><i class="bi bi-database" aria-hidden="true"></i> Persistência</strong>
-                                <span>Entity Framework Core, PostgreSQL, mapeamentos e migrations para dados do negócio e identidade.</span>
-                            </li>
-                            <li>
-                                <strong><i class="bi bi-shield-check" aria-hidden="true"></i> Identidade e qualidade</strong>
-                                <span>Rotas de autenticação por código de e-mail, sessão em cookie, CSRF, limites de requisições e testes no CI.</span>
-                            </li>
-                        </ul>
-                        <p class="projeto-status"><strong>Próxima etapa:</strong> expor os casos de uso de vaquinhas por endpoints HTTP e completar a integração da aplicação. A autenticação atual é preparada e testada em desenvolvimento; não há serviço público do Waca disponível.</p>
-                        <div class="waca-rodape">
-                            <ul class="tags" aria-label="Tecnologias">
-                                <li class="tag">C#</li>
-                                <li class="tag">.NET 10</li>
-                                <li class="tag">ASP.NET Core</li>
-                                <li class="tag">EF Core</li>
-                                <li class="tag">PostgreSQL</li>
+                <!-- WACA: backend real verificável + interface conceitual (imagens estáticas, frontend não implementado) -->
+                <article class="waca reveal" aria-labelledby="waca-titulo">
+                    <div class="waca-topo">
+                        <div class="waca-intro">
+                            <span class="waca-marca">
+                                <img src="img/logos-projetos/waca-logo-horizontal-branca.svg" alt="" class="waca-logo waca-logo-escuro" width="720" height="255" loading="lazy" decoding="async">
+                                <img src="img/logos-projetos/waca-logo-horizontal-preta.svg" alt="" class="waca-logo waca-logo-claro" width="720" height="255" loading="lazy" decoding="async">
+                            </span>
+                            <p class="eyebrow">Projeto autoral · Backend C#/.NET</p>
+                            <h4 class="waca-titulo" id="waca-titulo">Waca — Gestão de Fundos Coletivos</h4>
+                            <ul class="badges" aria-label="Situação do projeto">
+                                <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</li>
+                                <li class="badge badge-conceito"><i class="bi bi-phone" aria-hidden="true"></i>Interface conceitual</li>
                             </ul>
-                            <div class="waca-links">
-                                <a href="https://github.com/GuiFurlaneti/Waca" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/Waca/blob/main/Waca.Api/Autenticacao/EndpointsDeAutenticacao.cs" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-code-slash" aria-hidden="true"></i> Código de autenticação<span class="visually-hidden"> (abre em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/Waca/actions/workflows/dotnet-ci.yml" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-check2-circle" aria-hidden="true"></i> Testes e CI<span class="visually-hidden"> (abre em nova aba)</span></a>
+                            <p class="waca-lead">Plataforma autoral em desenvolvimento para organizar vaquinhas e fundos coletivos. O backend usa C#/.NET 10, arquitetura em camadas, PostgreSQL e autenticação por código de acesso, com foco em regras de negócio, segurança e testes automatizados.</p>
+                            <div class="projeto-links">
+                                <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                <a href="https://github.com/GuiFurlaneti/Waca/blob/main/Waca.Api/Autenticacao/EndpointsDeAutenticacao.cs" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-code-slash" aria-hidden="true"></i>Código de autenticação<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                <a href="https://github.com/GuiFurlaneti/Waca/actions/workflows/dotnet-ci.yml" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-check2-circle" aria-hidden="true"></i>Testes e CI<span class="visually-hidden"> (abre em nova aba)</span></a>
                             </div>
                         </div>
+
+                        <figure class="waca-midia">
+                            <button type="button" class="projeto-imagem-wrap waca-capa" id="waca-galeria"
+                                    data-galeria="img/secao-projetos/waca/waca-capa.webp|Visão geral, img/secao-projetos/waca/waca-01-minhas-vaquinhas.webp|Minhas vaquinhas, img/secao-projetos/waca/waca-02-resumo-vaquinha.webp|Resumo da vaquinha, img/secao-projetos/waca/waca-03-convite.webp|Convite individual, img/secao-projetos/waca/waca-04-pagamentos.webp|Pagamentos em análise, img/secao-projetos/waca/waca-05-minha-contribuicao.webp|Minha contribuição"
+                                    data-galeria-nome="Waca (interface conceitual)"
+                                    data-galeria-nota="Interface conceitual: imagens estáticas com valores fictícios. O frontend React ainda não foi implementado."
+                                    aria-label="Ampliar a interface conceitual do Waca (6 imagens)">
+                                <img src="img/secao-projetos/waca/waca-capa-1200.webp" srcset="img/secao-projetos/waca/waca-capa-1200.webp 1200w, img/secao-projetos/waca/waca-capa.webp 2400w" sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw" alt="Interface conceitual do Waca em três celulares: convite de participante, resumo da vaquinha e contribuição pessoal" class="projeto-imagem" width="1200" height="675" loading="lazy" decoding="async">
+                                <span class="waca-selo" aria-hidden="true">Interface conceitual</span>
+                                <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                            </button>
+                            <figcaption class="nota">Conceito de interface — frontend ainda não implementado. Imagens estáticas com valores fictícios.</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="waca-secao">
+                        <h5 class="waca-secao-titulo">O que já está implementado no backend</h5>
+                        <p class="waca-secao-intro">Evidências verificáveis no repositório público, independentes das imagens conceituais.</p>
+                        <ul class="waca-evidencias">
+                            <li>
+                                <strong><i class="bi bi-diagram-3" aria-hidden="true"></i> Domínio e casos de uso</strong>
+                                <span>Camadas Domain, Application, Infrastructure e Api; modelagem de vaquinhas e participações, com casos de uso para criar e listar as vaquinhas do usuário autenticado.</span>
+                            </li>
+                            <li>
+                                <strong><i class="bi bi-database" aria-hidden="true"></i> Dados e persistência</strong>
+                                <span>Entity Framework Core com PostgreSQL: contextos, mapeamentos e migrations para negócio e identidade, com testes de integração em contêiner (Testcontainers).</span>
+                            </li>
+                            <li>
+                                <strong><i class="bi bi-shield-check" aria-hidden="true"></i> Autenticação e qualidade</strong>
+                                <span>Endpoints HTTP de login por código de acesso, consulta da identidade e encerramento de sessões; cookie de sessão, proteção CSRF, limite de requisições e testes automatizados no CI.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="waca-secao">
+                        <h5 class="waca-secao-titulo">Interfaces planejadas</h5>
+                        <p class="waca-secao-intro">Conceito de interface aprovado para o Waca, em imagens estáticas com valores fictícios. Selecione uma tela para ampliar.</p>
+                        <ul class="waca-telas" aria-label="Telas conceituais do Waca">
+                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="1"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-01-minhas-vaquinhas-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Minhas vaquinhas</span></button></li>
+                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="2"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-02-resumo-vaquinha-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Resumo da vaquinha</span></button></li>
+                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="3"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-03-convite-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Convite individual</span></button></li>
+                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="4"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-04-pagamentos-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Pagamentos em análise</span></button></li>
+                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="5"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-05-minha-contribuicao-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Minha contribuição</span></button></li>
+                        </ul>
+                    </div>
+
+                    <div class="waca-rodape">
+                        <p class="projeto-status"><strong>Status:</strong> backend em desenvolvimento, validado por testes automatizados e ainda sem aplicação pública. O código de acesso só é entregue no ambiente de desenvolvimento, e os casos de uso de vaquinhas ainda não têm endpoints HTTP. <strong>Próxima etapa:</strong> expor esses casos de uso pela API.</p>
+                        <ul class="tags" aria-label="Tecnologias">
+                            <li class="tag">C#</li>
+                            <li class="tag">.NET 10</li>
+                            <li class="tag">ASP.NET Core</li>
+                            <li class="tag">EF Core</li>
+                            <li class="tag">PostgreSQL</li>
+                            <li class="tag">Testcontainers</li>
+                        </ul>
                     </div>
                 </article>
 
