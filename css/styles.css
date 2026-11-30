@@ -896,64 +896,92 @@ body.light-mode #icon-sun { display: inline; }
 .contribuicao-info .projeto-links { margin-top: auto; padding-top: 1.5rem; }
 
 /* 10. EM DESENVOLVIMENTO — WACA
+   Backend real (evidências verificáveis) + interface conceitual (imagens
+   estáticas). Destaque menor que o Campin, que segue como case principal.
    ------------------------------------------------------------------------ */
-.projeto-compacto.waca {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 1.25rem;
-  padding: clamp(1.25rem, 0.9rem + 1.4vw, 1.85rem);
-  border: 1px dashed var(--border-strong);
-  border-radius: var(--r-lg);
+.waca {
+  position: relative;
+  padding: clamp(1.25rem, 0.6rem + 2.6vw, 2.75rem);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
   background: var(--surface);
   box-shadow: var(--shadow-card);
 }
-.waca-logo {
-  width: 52px;
-  height: 52px;
-  padding: 8px;
-  border-radius: var(--r-md);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-}
-.projeto-titulo {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.85rem;
-  margin-bottom: 0.85rem;
-}
-.projeto-titulo .projeto-nome { margin: 0; }
-.waca-corpo > p { max-width: 80ch; color: var(--text-2); }
-.projeto-status {
-  padding: 0.85rem 1rem;
-  border-left: 2px solid var(--badge-dev);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: var(--surface-2);
-  font-size: 0.925rem;
-}
-.projeto-status strong { color: var(--text); }
-.waca-rodape {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 1.25rem;
-}
-.waca-rodape .tags { margin: 0; }
 
-/* Evidências técnicas do Waca: leitura rápida sem simular uma interface pronta. */
+.waca-topo { display: grid; gap: 2rem; align-items: center; }
+
+/* Logo horizontal R03 monocromática: branca no tema escuro, preta no claro. */
+.waca-marca { display: block; margin-bottom: 1.1rem; }
+.waca-logo {
+  display: block;
+  width: auto;
+  height: clamp(44px, 3.4vw, 54px);
+}
+.waca-logo-claro { display: none; }
+body.light-mode .waca-logo-claro { display: block; }
+body.light-mode .waca-logo-escuro { display: none; }
+
+.waca-titulo {
+  margin: 0.75rem 0 1.1rem;
+  font-size: clamp(1.75rem, 1.25rem + 1.9vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.waca-lead { max-width: 62ch; color: var(--text-2); }
+.waca-intro .projeto-links { margin-top: 1.25rem; }
+.badge-conceito { color: var(--badge-estudo); }
+
+/* Capa conceitual: abre a mesma galeria das 5 telas no lightbox existente. */
+.waca-midia { display: grid; gap: 0.75rem; min-width: 0; margin: 0; }
+.waca-capa {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: #FFFFFF;
+}
+.waca-capa .projeto-imagem { display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+.waca-capa:hover .projeto-imagem { transform: scale(1.015); }
+.waca-selo {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(18, 18, 18, 0.82);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.waca-midia .nota { margin: 0; }
+
+.waca-secao {
+  margin-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  padding-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  border-top: 1px solid var(--border);
+}
+.waca-secao-titulo {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+.waca-secao-intro { margin: 0 0 1.1rem; color: var(--text-2); font-size: 0.925rem; }
+
+/* Evidências técnicas: leitura rápida sem simular uma interface pronta. */
 .waca-evidencias {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem;
-  margin: 1.25rem 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 .waca-evidencias li {
   min-width: 0;
-  padding: 0.95rem;
+  padding: 1rem 1.05rem;
   border: 1px solid var(--border);
   border-radius: var(--r-md);
   background: var(--surface-2);
@@ -962,32 +990,99 @@ body.light-mode #icon-sun { display: inline; }
   display: block;
   margin-bottom: 0.45rem;
   color: var(--text);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   line-height: 1.4;
 }
 .waca-evidencias strong i { margin-right: 0.28rem; color: var(--accent); }
 .waca-evidencias span {
   display: block;
   color: var(--text-2);
-  font-size: 0.83rem;
+  font-size: 0.85rem;
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
-.waca-links {
+
+/* Telas conceituais: miniaturas leves que abrem o lightbox na tela escolhida. */
+.waca-telas {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.waca-tela {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.55rem 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: zoom-in;
+  transition: border-color var(--t-fast), transform var(--t-fast);
+}
+.waca-tela:hover { border-color: var(--accent); transform: translateY(-2px); }
+.waca-tela-img {
+  display: flex;
+  justify-content: center;
+  aspect-ratio: 10 / 11;
+  padding-top: 0.5rem;
+  overflow: hidden;
+  border-radius: var(--r-sm);
+  background: #FFFFFF;
+}
+.waca-tela-img img { width: auto; max-width: 100%; height: 100%; object-fit: contain; object-position: top; }
+.waca-tela-nome { padding-inline: 0.15rem; font-size: 0.85rem; font-weight: 650; line-height: 1.3; }
+
+.waca-rodape {
+  margin-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  padding-top: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
+  border-top: 1px solid var(--border);
+}
+.projeto-status {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-left: 2px solid var(--badge-dev);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 0.925rem;
+}
+.projeto-status strong { color: var(--text); }
+.waca-rodape .tags { margin-top: 1rem; }
+
+@media (min-width: 1024px) {
+  .waca-topo { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 3rem; }
 }
 @media (max-width: 850px) {
   .waca-evidencias { grid-template-columns: 1fr; }
 }
-
-
-@media (max-width: 559px) {
-  .projeto-compacto.waca { grid-template-columns: 1fr; }
-  .waca-logo { width: 44px; height: 44px; }
+@media (max-width: 767px) {
+  .waca-telas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+@media (max-width: 559px) {
+  .waca-telas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .waca-titulo { margin: 0.6rem 0 1rem; }
+  /* Capa estreita: o selo sai de cima da imagem para não cobrir o título da composição. */
+  .waca-capa { display: flex; flex-direction: column; }
+  .waca-selo { position: static; order: -1; align-self: flex-start; margin: 0.6rem 0.6rem 0.1rem; }
+}
+
+/* Título e selo na mesma linha (cards de contribuição). */
+.projeto-titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  margin-bottom: 0.85rem;
+}
+.projeto-titulo .projeto-nome { margin: 0; }
 
 /* 11. CONTRIBUIÇÕES EM PROJETOS COLABORATIVOS
    ------------------------------------------------------------------------ */
@@ -1448,10 +1543,6 @@ body.light-mode #icon-sun { display: inline; }
   border-radius: var(--r-sm);
 }
 body.light-mode .campin-logo { background: #19212c; padding: 4px; }
-.waca-logo { object-fit: contain; }
-/* A marca do Waca é escura (#292d30): no tema escuro ela fica sobre um bloco claro,
-   assim como a marca branca do Campin fica sobre um bloco escuro no tema claro. */
-body:not(.light-mode) .waca-logo { background: #E9EEF2; border-color: transparent; }
 
 /* Prévia em vídeo do Campin: janela sob demanda, sem autoplay. */
 #campin-video-abrir[hidden] { display: none; }
@@ -1590,5 +1681,6 @@ body.lightbox-travado { overflow: hidden; }
   .btn:hover,
   .canal:hover,
   .miniatura:hover,
+  .waca-tela:hover,
   .projeto-imagem-wrap:hover .projeto-imagem { transform: none; }
 }
