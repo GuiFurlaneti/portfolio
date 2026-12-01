@@ -656,7 +656,6 @@ body.light-mode #icon-sun { display: inline; }
   height: 1px;
   background: var(--border);
 }
-.subtitulo-intro { max-width: 62ch; margin: -0.5rem 0 1.75rem; color: var(--text-2); }
 
 /* 7. SOBRE
    ------------------------------------------------------------------------ */
@@ -715,9 +714,11 @@ body.light-mode #icon-sun { display: inline; }
   .sobre-fatos { padding-left: 3rem; border-left: 1px solid var(--border); }
 }
 
-/* 8. PROJETOS — CAMPIN (destaque)
+/* 8. PROJETOS PRINCIPAIS — DESTAQUE (componente compartilhado por Campin e Waca)
+   Esquerda: identidade, subtítulo, selo e descrição. Direita: imagem principal,
+   miniaturas e legenda. Abaixo, uma faixa de ações com largura total do card.
    ------------------------------------------------------------------------ */
-.campin {
+.destaque {
   position: relative;
   padding: clamp(1.25rem, 0.6rem + 2.6vw, 2.75rem);
   border: 1px solid var(--border);
@@ -728,7 +729,7 @@ body.light-mode #icon-sun { display: inline; }
   box-shadow: var(--shadow-card);
   overflow: hidden;
 }
-.campin::before {
+.destaque::before {
   content: "";
   position: absolute;
   inset: 0 0 auto;
@@ -737,16 +738,17 @@ body.light-mode #icon-sun { display: inline; }
   opacity: 0.55;
 }
 
-.campin-topo { display: grid; gap: 2rem; align-items: center; }
+.destaque-topo { display: grid; gap: 2rem; align-items: start; }
 
-.campin-titulo {
-  margin: 0.75rem 0 1.25rem;
+.destaque-titulo {
+  margin: 0 0 1.25rem;
   font-size: clamp(2.6rem, 1.7rem + 3.4vw, 4.25rem);
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.045em;
 }
-.campin-subtitulo {
+.destaque-marca { display: flex; align-items: center; gap: clamp(0.5rem, 1.2vw, 0.9rem); }
+.destaque-subtitulo {
   display: block;
   margin-top: 0.6rem;
   color: var(--text-2);
@@ -755,44 +757,40 @@ body.light-mode #icon-sun { display: inline; }
   letter-spacing: -0.015em;
   line-height: 1.3;
 }
-.campin-intro p { color: var(--text-2); }
-.campin-intro .campin-lead { color: var(--text); font-size: 1.05rem; }
-.campin-intro .nota { color: var(--text-3); }
+/* Símbolo do Campin (branco no tema escuro, preto no claro, mesmo arquivo) */
+.destaque-simbolo {
+  display: block;
+  flex-shrink: 0;
+  width: clamp(40px, 3.3vw, 52px);
+  height: clamp(40px, 3.3vw, 52px);
+  object-fit: contain;
+}
+body.light-mode .campin-logo { filter: brightness(0); }
+/* Logo horizontal do Waca (símbolo + nome): mesma altura visual do título do Campin */
+.destaque-logotipo { display: block; width: auto; height: clamp(54px, 2.6rem + 2.4vw, 84px); margin: -0.08em 0 -0.08em -0.12em; }
+.waca-logo-claro { display: none; }
+body.light-mode .waca-logo-claro { display: block; }
+body.light-mode .waca-logo-escuro { display: none; }
+
+.destaque-intro p { color: var(--text-2); }
+.destaque-intro .destaque-lead { color: var(--text); font-size: 1.05rem; }
+.destaque-intro .tags { margin-top: 1rem; }
 .projeto-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
 
-.campin-midia { display: grid; gap: 0.85rem; min-width: 0; }
-/* A imagem de destaque já é uma composição completa (fundo, marca e aparelhos):
-   ocupa o quadro inteiro, sem moldura interna nem sombra, com os cantos do componente. */
-.campin-imagem {
+/* Imagem principal: composição completa (fundo, marca e aparelhos), sem moldura interna */
+.destaque-midia { display: grid; gap: 0.85rem; min-width: 0; }
+.destaque-imagem {
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
-  background: var(--surface-2);
+  background: #FFFFFF;
 }
-.campin-imagem .projeto-imagem {
-  display: block;
-  aspect-ratio: 1672 / 941;
-  object-fit: contain;
-}
-.campin-imagem:hover .projeto-imagem { transform: scale(1.015); }
+.destaque-imagem .projeto-imagem { display: block; width: 100%; height: auto; object-fit: contain; }
+.destaque-imagem:hover .projeto-imagem { transform: scale(1.015); }
+.destaque-midia .nota { margin-top: 0; }
 
-.galeria-contagem {
-  position: absolute;
-  left: 12px;
-  bottom: 12px;
-  display: none;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.3rem 0.65rem;
-  border: 1px solid var(--border-strong);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
-  color: var(--text);
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-
-.campin-miniaturas {
+/* Miniaturas das telas, logo abaixo da imagem principal */
+.destaque-miniaturas {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.5rem;
@@ -823,36 +821,108 @@ body.light-mode #icon-sun { display: inline; }
 .miniatura:hover { border-color: var(--accent); transform: translateY(-2px); }
 .miniatura:hover img,
 .miniatura:focus-visible img { opacity: 1; }
-.campin-midia .nota { margin-top: 0; }
+/* Telas de celular (Waca): proporção vertical inteira, sem corte */
+.miniatura--retrato { aspect-ratio: 4 / 5; padding-top: 4px; background: #FFFFFF; }
+.miniatura--retrato img { object-fit: contain; object-position: top center; opacity: 0.92; }
 
-.campin-detalhes {
+/* Faixa de ações: os botões cabem lado a lado no desktop */
+.destaque-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  margin-top: 1.75rem;
+}
+.destaque-acoes .projeto-links { flex: 0 1 auto; min-width: 0; margin-top: 0; }
+.destaque-acoes .nota { flex: 1 1 18rem; max-width: 62ch; margin: 0; }
+
+/* Campin: Funcionalidades e Arquitetura (pertencem só ao slide do Campin) */
+.destaque-detalhes {
   display: grid;
   gap: 2rem;
   margin-top: clamp(2rem, 1.5rem + 2vw, 3rem);
   padding-top: clamp(2rem, 1.5rem + 2vw, 2.75rem);
   border-top: 1px solid var(--border);
 }
-.campin-arquitetura p { margin: 0; color: var(--text-2); }
+.destaque-arquitetura p { margin: 0; color: var(--text-2); }
 
-/* Mobile/tablet: a captura vem logo após o card começar, antes do texto longo */
+/* Mobile/tablet: a imagem vem antes do texto */
 @media (max-width: 1023px) {
-  .campin-midia { order: -1; }
+  .destaque-midia { order: -1; }
 }
 @media (min-width: 640px) {
   .destaques-colunas { grid-template-columns: 1fr 1fr; gap: 0.85rem 1.75rem; }
 }
 @media (min-width: 1024px) {
-  .campin-topo { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 3.5rem; }
-  .campin-detalhes { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3.5rem; }
+  .destaque-topo { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 3.5rem; }
+  .destaque-detalhes { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3.5rem; }
+  .destaque-acoes .projeto-links { flex-wrap: nowrap; }
 }
 
-/* 9. PROJETOS — GRID (Classe Eventos e To-do App)
+/* 9. CARROSSEL (Projetos principais e Outros projetos)
+   Sem JS, os itens aparecem em coluna; com JS (.carrossel--ativo), em trilho horizontal.
    ------------------------------------------------------------------------ */
-.projetos-grid { display: grid; gap: 1.5rem; }
-@media (min-width: 768px) { .projetos-grid { grid-template-columns: 1fr 1fr; } }
+.carrossel { --por-vez: 1; --vao: 1.5rem; }
+.carrossel + .carrossel { margin-top: clamp(3.5rem, 2.5rem + 3vw, 5rem); }
 
-.projeto-card,
-.contribuicao {
+.carrossel-cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.subtitulo.carrossel-titulo { flex: 1 1 auto; min-width: 0; margin: 0; }
+.carrossel-controles { margin-left: auto; }
+.carrossel-controles { display: flex; align-items: center; gap: 0.5rem; }
+.carrossel-posicao {
+  min-width: 3.5em;
+  margin-right: 0.25rem;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-align: right;
+  white-space: nowrap;
+}
+.carrossel-seta { width: 44px; height: 44px; color: var(--text); border-color: var(--border-strong); }
+.carrossel-seta:hover { color: var(--accent); border-color: var(--accent); }
+.carrossel-seta[aria-disabled="true"] { opacity: 0.38; cursor: default; }
+.carrossel-seta[aria-disabled="true"]:hover { color: var(--text); border-color: var(--border-strong); background: transparent; }
+.carrossel:not(.carrossel--ativo) .carrossel-controles { display: none; }
+
+.carrossel-intro { max-width: 70ch; margin: -0.5rem 0 1.5rem; color: var(--text-2); }
+
+.carrossel-trilho { display: grid; gap: var(--vao); }
+
+.carrossel--ativo .carrossel-janela {
+  /* Espaço para a sombra dos cards; a altura acompanha os itens visíveis */
+  overflow: hidden;
+  padding-bottom: 1.5rem;
+  margin-bottom: -1.5rem;
+  transition: height var(--t-med);
+}
+.carrossel--ativo .carrossel-trilho {
+  display: flex;
+  align-items: flex-start;
+  transition: transform 0.45s var(--ease);
+}
+.carrossel--ativo .carrossel-item {
+  flex: 0 0 calc((100% - (var(--por-vez) - 1) * var(--vao)) / var(--por-vez));
+  min-width: 0;
+}
+/* Itens fora de vista deixam de ser desenhados depois que o deslizamento termina */
+.carrossel--ativo .carrossel-item:not(.carrossel-item--visivel) { visibility: hidden; transition: visibility 0s linear 0.45s; }
+.carrossel--ativo.sem-transicao .carrossel-trilho,
+.carrossel--ativo.sem-transicao .carrossel-janela { transition: none; }
+
+@media (min-width: 768px) {
+  .carrossel--outros { --por-vez: 2; }
+}
+
+/* 10. OUTROS PROJETOS — CARDS
+   ------------------------------------------------------------------------ */
+.projeto-card {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -861,13 +931,15 @@ body.light-mode #icon-sun { display: inline; }
   background: var(--surface);
   box-shadow: var(--shadow-card);
   overflow: hidden;
-  transition: border-color var(--t-med), transform var(--t-med);
+  transition: border-color var(--t-med);
 }
-.projeto-card:hover,
-.contribuicao:hover { border-color: var(--border-strong); }
+.projeto-card:hover { border-color: var(--border-strong); }
 
-.projeto-midia,
-.contribuicao-midia {
+.projeto-midia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   padding: clamp(1rem, 0.6rem + 1.6vw, 1.75rem);
   border-bottom: 1px solid var(--border);
   background:
@@ -875,248 +947,9 @@ body.light-mode #icon-sun { display: inline; }
     var(--surface-2);
   overflow: hidden;
 }
-.projeto-midia .projeto-imagem,
-.contribuicao-midia .projeto-imagem { filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.28)); }
-
-.projeto-info,
-.contribuicao-info {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  padding: clamp(1.25rem, 0.9rem + 1.4vw, 1.85rem);
-}
-.projeto-info .eyebrow { margin-bottom: 0.75rem; }
-.projeto-info p,
-.contribuicao-info p { color: var(--text-2); }
-
-.projeto-nome {
-  margin: 0 0 0.85rem;
-  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.45rem);
-  font-weight: 750;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-.projeto-info .badges { margin-bottom: 1rem; }
-.projeto-info .projeto-links,
-.contribuicao-info .projeto-links { margin-top: auto; padding-top: 1.5rem; }
-
-/* 10. EM DESENVOLVIMENTO — WACA
-   Backend real (evidências verificáveis) + interface conceitual (imagens
-   estáticas). Destaque menor que o Campin, que segue como case principal.
-   ------------------------------------------------------------------------ */
-.waca {
-  position: relative;
-  padding: clamp(1.25rem, 0.6rem + 2.6vw, 2.75rem);
-  border: 1px solid var(--border);
-  border-radius: var(--r-xl);
-  background: var(--surface);
-  box-shadow: var(--shadow-card);
-}
-
-.waca-topo { display: grid; gap: 2rem; align-items: center; }
-
-/* Logo horizontal R03 monocromática: branca no tema escuro, preta no claro. */
-.waca-marca { display: block; margin-bottom: 1.1rem; }
-.waca-logo {
-  display: block;
-  width: auto;
-  height: clamp(44px, 3.4vw, 54px);
-}
-.waca-logo-claro { display: none; }
-body.light-mode .waca-logo-claro { display: block; }
-body.light-mode .waca-logo-escuro { display: none; }
-
-.waca-titulo {
-  margin: 0.75rem 0 1.1rem;
-  font-size: clamp(1.75rem, 1.25rem + 1.9vw, 2.6rem);
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -0.035em;
-}
-.waca-lead { max-width: 62ch; color: var(--text-2); }
-.waca-intro .projeto-links { margin-top: 1.25rem; }
-.badge-conceito { color: var(--badge-estudo); }
-
-/* Capa conceitual: abre a mesma galeria das 5 telas no lightbox existente. */
-.waca-midia { display: grid; gap: 0.75rem; min-width: 0; margin: 0; }
-.waca-capa {
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--r-lg);
-  background: #FFFFFF;
-}
-.waca-capa .projeto-imagem { display: block; aspect-ratio: 16 / 9; object-fit: cover; }
-.waca-capa:hover .projeto-imagem { transform: scale(1.015); }
-.waca-selo {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  padding: 0.28rem 0.7rem;
-  border-radius: 999px;
-  background: rgba(18, 18, 18, 0.82);
-  color: #FFFFFF;
-  font-size: 0.75rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-.waca-midia .nota { margin: 0; }
-
-.waca-secao {
-  margin-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
-  padding-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
-  border-top: 1px solid var(--border);
-}
-.waca-secao-titulo {
-  margin: 0 0 0.35rem;
-  font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
-  font-weight: 750;
-  letter-spacing: -0.015em;
-  line-height: 1.3;
-}
-.waca-secao-intro { margin: 0 0 1.1rem; color: var(--text-2); font-size: 0.925rem; }
-
-/* Evidências técnicas: leitura rápida sem simular uma interface pronta. */
-.waca-evidencias {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.waca-evidencias li {
-  min-width: 0;
-  padding: 1rem 1.05rem;
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  background: var(--surface-2);
-}
-.waca-evidencias strong {
-  display: block;
-  margin-bottom: 0.45rem;
-  color: var(--text);
-  font-size: 0.9rem;
-  line-height: 1.4;
-}
-.waca-evidencias strong i { margin-right: 0.28rem; color: var(--accent); }
-.waca-evidencias span {
-  display: block;
-  color: var(--text-2);
-  font-size: 0.85rem;
-  line-height: 1.55;
-  overflow-wrap: anywhere;
-}
-
-/* Telas conceituais: miniaturas leves que abrem o lightbox na tela escolhida. */
-.waca-telas {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.waca-tela {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  width: 100%;
-  height: 100%;
-  padding: 0.55rem 0.55rem 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  background: var(--surface-2);
-  color: var(--text);
-  font: inherit;
-  text-align: left;
-  cursor: zoom-in;
-  transition: border-color var(--t-fast), transform var(--t-fast);
-}
-.waca-tela:hover { border-color: var(--accent); transform: translateY(-2px); }
-.waca-tela-img {
-  display: flex;
-  justify-content: center;
-  aspect-ratio: 10 / 11;
-  padding-top: 0.5rem;
-  overflow: hidden;
-  border-radius: var(--r-sm);
-  background: #FFFFFF;
-}
-.waca-tela-img img { width: auto; max-width: 100%; height: 100%; object-fit: contain; object-position: top; }
-.waca-tela-nome { padding-inline: 0.15rem; font-size: 0.85rem; font-weight: 650; line-height: 1.3; }
-
-.waca-rodape {
-  margin-top: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
-  padding-top: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
-  border-top: 1px solid var(--border);
-}
-.projeto-status {
-  margin: 0;
-  padding: 0.85rem 1rem;
-  border-left: 2px solid var(--badge-dev);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: var(--surface-2);
-  color: var(--text-2);
-  font-size: 0.925rem;
-}
-.projeto-status strong { color: var(--text); }
-.waca-rodape .tags { margin-top: 1rem; }
-
-@media (min-width: 1024px) {
-  .waca-topo { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 3rem; }
-}
-@media (max-width: 850px) {
-  .waca-evidencias { grid-template-columns: 1fr; }
-}
-@media (max-width: 767px) {
-  .waca-telas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-@media (max-width: 559px) {
-  .waca-telas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
-  .waca-titulo { margin: 0.6rem 0 1rem; }
-  /* Capa estreita: o selo sai de cima da imagem para não cobrir o título da composição. */
-  .waca-capa { display: flex; flex-direction: column; }
-  .waca-selo { position: static; order: -1; align-self: flex-start; margin: 0.6rem 0.6rem 0.1rem; }
-}
-
-/* Título e selo na mesma linha (cards de contribuição). */
-.projeto-titulo {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.85rem;
-  margin-bottom: 0.85rem;
-}
-.projeto-titulo .projeto-nome { margin: 0; }
-
-/* 11. CONTRIBUIÇÕES EM PROJETOS COLABORATIVOS
-   ------------------------------------------------------------------------ */
-.contribuicoes-lista {
-  display: grid;
-  gap: 1.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-/* Desktop: cada contribuição em uma linha (imagem à esquerda, texto à direita).
-   A altura acompanha o conteúdo de cada card, sem espaço vazio no card mais curto. */
-@media (min-width: 900px) {
-  .contribuicao { flex-direction: row; align-items: stretch; }
-  .contribuicao-midia {
-    display: flex;
-    flex: 0 0 44%;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border-bottom: 0;
-    border-right: 1px solid var(--border);
-  }
-  .contribuicao-info { justify-content: center; }
-  .contribuicao-info .projeto-links { margin-top: 0; padding-top: 1.25rem; }
-}
-
+.projeto-midia .projeto-imagem { filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.28)); }
 /* Telas recortadas (sem moldura de dispositivo): cantos e borda próprios */
-.contribuicao-midia .projeto-tela {
+.projeto-midia .projeto-tela {
   border: 1px solid var(--border);
   border-radius: var(--r-sm);
   filter: none;
@@ -1138,8 +971,22 @@ body.light-mode .waca-logo-escuro { display: none; }
   text-transform: uppercase;
 }
 
-.contribuicao-info .projeto-titulo { margin-bottom: 0.75rem; }
-.contribuicao-info .badges { margin-bottom: 0.9rem; }
+.projeto-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(1.25rem, 0.9rem + 1.4vw, 1.85rem);
+}
+.projeto-info p { color: var(--text-2); }
+.projeto-nome {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.45rem);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.projeto-info .badges { margin-bottom: 1rem; }
+.projeto-info .projeto-links { margin-top: auto; padding-top: 1.5rem; }
 
 .participacao {
   display: flex;
@@ -1165,9 +1012,8 @@ body.light-mode .waca-logo-escuro { display: none; }
 }
 .papel-design { color: var(--badge-colaborativo); background: color-mix(in srgb, var(--badge-colaborativo) 12%, transparent); }
 .papel-codigo { color: var(--accent); background: var(--accent-soft); }
-.contribuicao-info .tags { margin-top: 0.25rem; }
 
-/* 12. CURRÍCULO
+/* 11. CURRÍCULO
    ------------------------------------------------------------------------ */
 .curriculo-cabecalho { display: grid; gap: 1.25rem; }
 @media (min-width: 768px) {
@@ -1402,7 +1248,7 @@ body.light-mode .waca-logo-escuro { display: none; }
 .habilidades-lista i { color: var(--accent); }
 .logo-monocromatico { filter: var(--mono-invert); }
 
-/* 13. CONTATO E RODAPÉ
+/* 12. CONTATO E RODAPÉ
    ------------------------------------------------------------------------ */
 .secao-contato { padding-top: 0; }
 .contato-painel {
@@ -1494,7 +1340,7 @@ body.light-mode .waca-logo-escuro { display: none; }
 }
 .footer-topo:hover { color: var(--accent); }
 
-/* 13b. RITMO VERTICAL NO MOBILE
+/* 12b. RITMO VERTICAL NO MOBILE
    Espaçamentos mais enxutos em telas pequenas, sem esconder conteúdo de texto.
    ------------------------------------------------------------------------ */
 @media (max-width: 559px) {
@@ -1506,18 +1352,25 @@ body.light-mode .waca-logo-escuro { display: none; }
   .fato { padding: 0.8rem 0; }
   .secao-cabecalho { margin-bottom: 1.5rem; }
   .subtitulo { margin: 2.75rem 0 1.1rem; }
-  .subtitulo-intro { margin-bottom: 1.25rem; }
 
-  /* Campin: as miniaturas (alvos de ~60px) são recolhidas; a imagem principal
-     abre a mesma galeria de 5 telas e mostra o indicador "5 telas". */
-  .campin-miniaturas { display: none; }
-  .galeria-contagem { display: inline-flex; }
-  /* Na imagem de destaque, os selos ficam nos cantos superiores (só fundo), sem cobrir celular nem notebook. */
-  .campin-imagem .galeria-contagem { top: 10px; bottom: auto; left: 10px; }
-  .campin-imagem .zoom-icone { top: 10px; bottom: auto; right: 10px; }
-  .campin-titulo { margin: 0.6rem 0 1rem; }
-  .campin-intro .projeto-links { margin-top: 1.25rem; }
-  .campin-detalhes { gap: 1.5rem; margin-top: 1.75rem; padding-top: 1.5rem; }
+  /* Projetos: as miniaturas viram uma faixa rolável, com alvos de toque confortáveis;
+     o selo de ampliar fica no canto superior (só fundo), sem cobrir os aparelhos. */
+  .carrossel { --vao: 1rem; }
+  .carrossel + .carrossel { margin-top: 2.75rem; }
+  .destaque-miniaturas {
+    display: flex;
+    gap: 0.5rem;
+    padding-bottom: 4px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+  }
+  .destaque-miniaturas > li { flex: 0 0 112px; scroll-snap-align: start; }
+  .destaque-miniaturas--retrato > li { flex-basis: 84px; }
+  .destaque-imagem .zoom-icone { top: 10px; bottom: auto; right: 10px; }
+  .destaque-titulo { margin-bottom: 1rem; }
+  .destaque-acoes { margin-top: 1.25rem; }
+  .destaque-detalhes { gap: 1.5rem; margin-top: 1.75rem; padding-top: 1.5rem; }
 
   /* Listas técnicas: itens separados por linhas finas, mais fáceis de percorrer */
   .destaques { gap: 0; }
@@ -1525,32 +1378,15 @@ body.light-mode .waca-logo-escuro { display: none; }
   .destaques li:first-child { border-top: 0; padding-top: 0; }
   .destaques li:last-child { padding-bottom: 0; }
 
-  .projetos-grid,
-  .contribuicoes-lista { gap: 1.25rem; }
-  .projeto-midia,
-  .contribuicao-midia { padding: 0.85rem; }
-  .projeto-info,
-  .contribuicao-info { padding: 1.15rem; }
-  .projeto-info .projeto-links,
-  .contribuicao-info .projeto-links { padding-top: 1.15rem; }
+  .projeto-midia { padding: 0.85rem; }
+  .projeto-info { padding: 1.15rem; }
+  .projeto-info .projeto-links { padding-top: 1.15rem; }
 
   .timeline-item + .timeline-item { margin-top: 0.75rem; }
   .timeline-lista { margin-top: 0.75rem; }
   .timeline-lista li { margin-top: 0.3rem; font-size: 0.925rem; }
   .contato-painel { gap: 1.5rem; }
 }
-
-/* Identidade dos projetos, sem competir com as capturas de tela. */
-.campin-marca { display: inline-flex; align-items: center; gap: clamp(0.5rem, 1.2vw, 0.9rem); }
-.campin-logo {
-  display: block;
-  width: clamp(40px, 3.3vw, 52px);
-  height: clamp(40px, 3.3vw, 52px);
-  object-fit: contain;
-  flex-shrink: 0;
-  border-radius: var(--r-sm);
-}
-body.light-mode .campin-logo { background: #19212c; padding: 4px; }
 
 /* Prévia em vídeo do Campin: janela sob demanda, sem autoplay. */
 #campin-video-abrir[hidden] { display: none; }
@@ -1600,7 +1436,7 @@ body.light-mode .campin-logo { background: #19212c; padding: 4px; }
 }
 .campin-video-nota { margin: 0; padding: 0.75rem 1.2rem 1rem; color: #b4bec9; font-size: 0.8rem; }
 
-/* 14. LIGHTBOX (sempre escuro, independente do tema)
+/* 13. LIGHTBOX (sempre escuro, independente do tema)
    ------------------------------------------------------------------------ */
 body.lightbox-travado { overflow: hidden; }
 
@@ -1667,7 +1503,7 @@ body.lightbox-travado { overflow: hidden; }
 .lightbox-nota:empty,
 .lightbox-titulo:empty { display: none; }
 
-/* 15. REVEAL E MOVIMENTO
+/* 14. REVEAL E MOVIMENTO
    ------------------------------------------------------------------------ */
 .js .reveal {
   opacity: 0;
@@ -1689,6 +1525,5 @@ body.lightbox-travado { overflow: hidden; }
   .btn:hover,
   .canal:hover,
   .miniatura:hover,
-  .waca-tela:hover,
   .projeto-imagem-wrap:hover .projeto-imagem { transform: none; }
 }
