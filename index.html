@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
           integrity="sha384-Ay26V7L8bsJTsX9Sxclnvsn+hkdiwRnrjZJXqKmkIDobPgIIWBOVguEcQQLDuhfN" crossorigin="anonymous">
     <!-- ESTILOS -->
-    <link rel="stylesheet" href="css/styles.css?v=33">
+    <link rel="stylesheet" href="css/styles.css?v=34">
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
@@ -248,14 +248,7 @@
                                             <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</li>
                                         </ul>
                                         <p class="destaque-lead">Plataforma autoral em desenvolvimento para organizar vaquinhas e fundos coletivos. O backend usa C#/.NET 10, arquitetura em camadas, PostgreSQL e autenticação por código de acesso, com foco em regras de negócio, segurança e testes automatizados.</p>
-                                        <ul class="tags" aria-label="Tecnologias">
-                                            <li class="tag">C#</li>
-                                            <li class="tag">.NET 10</li>
-                                            <li class="tag">ASP.NET Core</li>
-                                            <li class="tag">EF Core</li>
-                                            <li class="tag">PostgreSQL</li>
-                                            <li class="tag">Testcontainers</li>
-                                        </ul>
+                                        <p>Sou responsável pela idealização e condução do desenvolvimento do backend do Waca, incluindo a modelagem das regras de negócio, a arquitetura em camadas, os casos de uso, a persistência em PostgreSQL e a autenticação por código de acesso, com testes automatizados.</p>
                                     </div>
 
                                     <div class="destaque-midia">
@@ -281,6 +274,32 @@
                                 <div class="destaque-acoes">
                                     <div class="projeto-links">
                                         <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                                <div class="destaque-detalhes">
+                                    <div>
+                                        <h5 class="rotulo">Funcionalidades</h5>
+                                        <ul class="destaques destaques-colunas">
+                                            <li><i class="bi bi-collection" aria-hidden="true"></i>Criação e listagem de vaquinhas com PostgreSQL, ainda sem endpoints HTTP</li>
+                                            <li><i class="bi bi-key" aria-hidden="true"></i>Login por código temporário e consulta da sessão autenticada pela API</li>
+                                            <li><i class="bi bi-box-arrow-right" aria-hidden="true"></i>Sessões persistidas, com logout e revogação de todas as sessões</li>
+                                            <li><i class="bi bi-cash-coin" aria-hidden="true"></i>Regras de cotas e pagamentos testadas no domínio, ainda sem persistência</li>
+                                            <li><i class="bi bi-shield-lock" aria-hidden="true"></i>Proteção CSRF, limite de requisições e sessão validada a cada requisição</li>
+                                            <li><i class="bi bi-check2-square" aria-hidden="true"></i>Testes de domínio, aplicação, arquitetura, API e integração com PostgreSQL</li>
+                                        </ul>
+                                    </div>
+                                    <div class="destaque-arquitetura">
+                                        <h5 class="rotulo">Arquitetura</h5>
+                                        <p>Backend em C#/.NET 10 com ASP.NET Core, organizado nas camadas Domain, Application, Infrastructure e Api. Persistência com Entity Framework Core e PostgreSQL, incluindo identidade e sessões de acesso. Testes automatizados com xUnit, Testcontainers e integração contínua pelo GitHub Actions.</p>
+                                        <ul class="tags" aria-label="Tecnologias">
+                                            <li class="tag">C#</li>
+                                            <li class="tag">.NET 10</li>
+                                            <li class="tag">ASP.NET Core</li>
+                                            <li class="tag">EF Core</li>
+                                            <li class="tag">PostgreSQL</li>
+                                            <li class="tag">xUnit</li>
+                                            <li class="tag">Testcontainers</li>
+                                        </ul>
                                     </div>
                                 </div>
                             </article>

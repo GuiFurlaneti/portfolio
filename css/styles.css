@@ -774,7 +774,6 @@ body.light-mode .waca-logo-escuro { display: none; }
 
 .destaque-intro p { color: var(--text-2); }
 .destaque-intro .destaque-lead { color: var(--text); font-size: 1.05rem; }
-.destaque-intro .tags { margin-top: 1rem; }
 .projeto-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
 
 /* Imagem principal: composição completa (fundo, marca e aparelhos), sem moldura interna */
