@@ -761,15 +761,20 @@ body.light-mode #icon-sun { display: inline; }
 .projeto-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
 
 .campin-midia { display: grid; gap: 0.85rem; min-width: 0; }
+/* A imagem de destaque já é uma composição completa (fundo, marca e aparelhos):
+   ocupa o quadro inteiro, sem moldura interna nem sombra, com os cantos do componente. */
 .campin-imagem {
-  padding: clamp(0.75rem, 0.4rem + 1.4vw, 1.5rem);
+  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
-  background:
-    radial-gradient(90% 80% at 50% 10%, var(--accent-soft), transparent 70%),
-    var(--surface-2);
+  background: var(--surface-2);
 }
-.campin-imagem .projeto-imagem { filter: drop-shadow(0 24px 30px rgba(0, 0, 0, 0.35)); }
+.campin-imagem .projeto-imagem {
+  display: block;
+  aspect-ratio: 1672 / 941;
+  object-fit: contain;
+}
+.campin-imagem:hover .projeto-imagem { transform: scale(1.015); }
 
 .galeria-contagem {
   position: absolute;
@@ -1507,6 +1512,9 @@ body.light-mode .waca-logo-escuro { display: none; }
      abre a mesma galeria de 5 telas e mostra o indicador "5 telas". */
   .campin-miniaturas { display: none; }
   .galeria-contagem { display: inline-flex; }
+  /* Na imagem de destaque, os selos ficam nos cantos superiores (só fundo), sem cobrir celular nem notebook. */
+  .campin-imagem .galeria-contagem { top: 10px; bottom: auto; left: 10px; }
+  .campin-imagem .zoom-icone { top: 10px; bottom: auto; right: 10px; }
   .campin-titulo { margin: 0.6rem 0 1rem; }
   .campin-intro .projeto-links { margin-top: 1.25rem; }
   .campin-detalhes { gap: 1.5rem; margin-top: 1.75rem; padding-top: 1.5rem; }
