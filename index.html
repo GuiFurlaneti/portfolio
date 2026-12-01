@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
           integrity="sha384-Ay26V7L8bsJTsX9Sxclnvsn+hkdiwRnrjZJXqKmkIDobPgIIWBOVguEcQQLDuhfN" crossorigin="anonymous">
     <!-- ESTILOS -->
-    <link rel="stylesheet" href="css/styles.css?v=32">
+    <link rel="stylesheet" href="css/styles.css?v=33">
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_io/favicon-16x16.png">
@@ -157,277 +157,265 @@
                     <p class="secao-intro">Do sistema em uso na empresa onde trabalho aos projetos de estudo e às contribuições em equipe.</p>
                 </header>
 
-                <!-- PROJETO PRINCIPAL: CAMPIN -->
-                <article class="campin reveal" aria-labelledby="campin-titulo">
-                    <div class="campin-topo">
-                        <div class="campin-intro">
-                            <p class="eyebrow"><span class="eyebrow-num">01</span> Projeto principal</p>
-                            <h3 class="campin-titulo" id="campin-titulo"><span class="campin-marca"><img src="img/logos-projetos/campin-logo-branco-144.webp" alt="" width="52" height="52" decoding="async" class="campin-logo">Campin</span> <span class="campin-subtitulo"><span class="visually-hidden">— </span>Plataforma de Gestão Operacional</span></h3>
-                            <ul class="badges" aria-label="Tipo de projeto">
-                                <li class="badge badge-autoral"><i class="bi bi-person" aria-hidden="true"></i>Projeto autoral</li>
-                                <li class="badge badge-uso-real"><i class="bi bi-check2-circle" aria-hidden="true"></i>Em uso na operação da empresa</li>
-                            </ul>
-                            <p class="campin-lead">Plataforma web que idealizei e desenvolvo a partir de necessidades reais da Classe A, empresa onde trabalho. O planejamento de regiões, as fotos enviadas pelas equipes de campo e o acompanhamento das campanhas ficavam em ferramentas separadas, e a consolidação para prestar contas era manual.</p>
-                            <p>Sou responsável pelo frontend, pela API REST e pela modelagem do banco de dados, que reúnem em uma única aplicação o cadastro de campanhas, a gestão das equipes e os registros feitos em campo.</p>
-                            <div class="projeto-links">
-                                <button type="button" class="btn btn-primario btn-sm" id="campin-video-abrir" aria-haspopup="dialog"><i class="bi bi-play-circle" aria-hidden="true"></i>Assistir demonstração<span class="visually-hidden"> do Campin (vídeo de 22 segundos, sem áudio)</span></button>
-                                <a href="https://github.com/GuiFurlaneti/ShowcaseCampin/blob/main/docs/Campin_Case_Tecnico_PUBLICO_2026.pdf" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Case técnico em PDF<span class="visually-hidden"> (abre no GitHub em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/ShowcaseCampin" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Showcase no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
-                            </div>
-                            <p class="nota">A demonstração (22 s) percorre dashboard, mapa, campanhas, fotos e relatórios, com dados sensíveis mascarados. Código-fonte privado; o case em PDF (13 páginas) detalha problema, solução e decisões técnicas.</p>
-                        </div>
-
-                        <div class="campin-midia">
-                            <button type="button" class="projeto-imagem-wrap campin-imagem" id="campin-galeria"
-                                    data-galeria="img/secao-projetos/campin-dashboard.webp|Dashboard e visão operacional, img/secao-projetos/campin-campanhas.webp|Planejamento e gestão de campanhas, img/secao-projetos/campin-evidencias-mapa.webp|Evidências fotográficas e mapa, img/secao-projetos/campin-relatorios.webp|Relatórios e indicadores, img/secao-projetos/campin-mobile-portal-cliente.webp|Interfaces móveis de campo e cliente"
-                                    data-galeria-nome="Campin"
-                                    data-galeria-nota="Imagens demonstrativas. Dados fictícios, sem relação com operações reais."
-                                    aria-label="Ampliar telas do Campin (5 imagens)">
-                                <img src="img/secao-projetos/campin-destaque-portfolio.webp" alt="Apresentação do Campin, plataforma de gestão operacional: dashboard com calendário de campanhas em um notebook e a tela de início de turno do operador em um celular, com dados de demonstração" class="projeto-imagem" width="1672" height="941" loading="lazy" decoding="async">
-                                <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                                <span class="galeria-contagem" aria-hidden="true"><i class="bi bi-images"></i> 5 telas</span>
-                            </button>
-                            <ul class="campin-miniaturas" aria-label="Telas do Campin">
-                                <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="0"><img src="img/secao-projetos/campin-dashboard-mini.webp" alt="" width="480" height="240" loading="lazy"><span class="visually-hidden">Ampliar: Dashboard e visão operacional</span></button></li>
-                                <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="1"><img src="img/secao-projetos/campin-campanhas-mini.webp" alt="" width="480" height="236" loading="lazy"><span class="visually-hidden">Ampliar: Planejamento e gestão de campanhas</span></button></li>
-                                <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="2"><img src="img/secao-projetos/campin-evidencias-mapa-mini.webp" alt="" width="480" height="270" loading="lazy"><span class="visually-hidden">Ampliar: Evidências fotográficas e mapa</span></button></li>
-                                <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="3"><img src="img/secao-projetos/campin-relatorios-mini.webp" alt="" width="480" height="237" loading="lazy"><span class="visually-hidden">Ampliar: Relatórios e indicadores</span></button></li>
-                                <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="4"><img src="img/secao-projetos/campin-mobile-portal-cliente-mini.webp" alt="" width="480" height="263" loading="lazy"><span class="visually-hidden">Ampliar: Interfaces móveis de campo e cliente</span></button></li>
-                            </ul>
-                            <p class="nota">Imagens demonstrativas. Dados fictícios, sem relação com operações reais.</p>
+                <!-- PROJETOS PRINCIPAIS: carrossel com Campin e Waca, um por vez -->
+                <div class="carrossel carrossel--principal reveal" data-carrossel role="region" aria-roledescription="carrossel" aria-labelledby="principais-titulo">
+                    <div class="carrossel-cabecalho">
+                        <h3 class="subtitulo carrossel-titulo" id="principais-titulo">Projetos principais</h3>
+                        <div class="carrossel-controles">
+                            <span class="carrossel-posicao" aria-hidden="true">1 / 2</span>
+                            <button type="button" class="carrossel-seta icon-btn" data-carrossel-anterior aria-controls="principais-trilho" aria-label="Projeto principal anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                            <button type="button" class="carrossel-seta icon-btn" data-carrossel-proximo aria-controls="principais-trilho" aria-label="Próximo projeto principal"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
                         </div>
                     </div>
+                    <p class="visually-hidden carrossel-anuncio" aria-live="polite" aria-atomic="true"></p>
+                    <div class="carrossel-janela">
+                        <div class="carrossel-trilho" id="principais-trilho">
 
-                    <div class="campin-detalhes">
-                        <div>
-                            <h4 class="rotulo">Funcionalidades</h4>
-                            <ul class="destaques destaques-colunas">
-                                <li><i class="bi bi-calendar3" aria-hidden="true"></i>Campanhas com calendário, clientes, lojas e equipes</li>
-                                <li><i class="bi bi-shield-lock" aria-hidden="true"></i>Autenticação e permissões por perfil verificadas na API</li>
-                                <li><i class="bi bi-camera" aria-hidden="true"></i>Registro de turnos e fotos pelos promotores em campo</li>
-                                <li><i class="bi bi-geo-alt" aria-hidden="true"></i>Mapa ao vivo das equipes e dados geográficos com PostGIS</li>
-                                <li><i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i>Relatórios com exportação em CSV e PDF e fotos em ZIP</li>
-                                <li><i class="bi bi-person-badge" aria-hidden="true"></i>Portal do cliente com campanhas, evidências e mapa</li>
-                            </ul>
-                        </div>
-                        <div class="campin-arquitetura">
-                            <h4 class="rotulo">Arquitetura</h4>
-                            <p>Frontend em React (PWA) hospedado na Cloudflare, API REST em Node.js com Fastify hospedada no Render e banco PostgreSQL com PostGIS para dados geográficos.</p>
-                            <ul class="tags" aria-label="Tecnologias">
-                                <li class="tag">React</li>
-                                <li class="tag">JavaScript</li>
-                                <li class="tag">Node.js</li>
-                                <li class="tag">Fastify</li>
-                                <li class="tag">PostgreSQL</li>
-                                <li class="tag">PostGIS</li>
-                            </ul>
+                            <!-- CAMPIN -->
+                            <article class="destaque destaque--campin carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="campin-titulo" data-carrossel-nome="Campin">
+                                <div class="destaque-topo">
+                                    <div class="destaque-intro">
+                                        <h4 class="destaque-titulo" id="campin-titulo"><span class="destaque-marca"><img src="img/logos-projetos/campin-logo-branco-144.webp" alt="" width="52" height="52" decoding="async" class="destaque-simbolo campin-logo">Campin</span> <span class="destaque-subtitulo"><span class="visually-hidden">— </span>Plataforma de Gestão Operacional</span></h4>
+                                        <ul class="badges" aria-label="Tipo de projeto">
+                                            <li class="badge badge-autoral"><i class="bi bi-person" aria-hidden="true"></i>Projeto autoral</li>
+                                        </ul>
+                                        <p class="destaque-lead">Plataforma web que idealizei e desenvolvo a partir de necessidades reais da Classe A, empresa onde trabalho. O planejamento de regiões, as fotos enviadas pelas equipes de campo e o acompanhamento das campanhas ficavam em ferramentas separadas, e a consolidação para prestar contas era manual.</p>
+                                        <p>Sou responsável pelo frontend, pela API REST e pela modelagem do banco de dados, que reúnem em uma única aplicação o cadastro de campanhas, a gestão das equipes e os registros feitos em campo.</p>
+                                    </div>
+
+                                    <div class="destaque-midia">
+                                        <button type="button" class="projeto-imagem-wrap destaque-imagem" id="campin-galeria"
+                                                data-galeria="img/secao-projetos/campin-dashboard.webp|Dashboard e visão operacional, img/secao-projetos/campin-campanhas.webp|Planejamento e gestão de campanhas, img/secao-projetos/campin-evidencias-mapa.webp|Evidências fotográficas e mapa, img/secao-projetos/campin-relatorios.webp|Relatórios e indicadores, img/secao-projetos/campin-mobile-portal-cliente.webp|Interfaces móveis de campo e cliente"
+                                                data-galeria-nome="Campin"
+                                                data-galeria-nota="Imagens demonstrativas. Dados fictícios, sem relação com operações reais."
+                                                aria-label="Ampliar telas do Campin (5 imagens)">
+                                            <img src="img/secao-projetos/campin-destaque-portfolio.webp" alt="Apresentação do Campin, plataforma de gestão operacional: dashboard com calendário de campanhas em um notebook e a tela de início de turno do operador em um celular, com dados de demonstração" class="projeto-imagem" width="1672" height="941" loading="lazy" decoding="async">
+                                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </button>
+                                        <ul class="destaque-miniaturas" aria-label="Telas do Campin" data-carrossel-ignorar>
+                                            <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="0"><img src="img/secao-projetos/campin-dashboard-mini.webp" alt="" width="480" height="240" loading="lazy"><span class="visually-hidden">Ampliar: Dashboard e visão operacional</span></button></li>
+                                            <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="1"><img src="img/secao-projetos/campin-campanhas-mini.webp" alt="" width="480" height="236" loading="lazy"><span class="visually-hidden">Ampliar: Planejamento e gestão de campanhas</span></button></li>
+                                            <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="2"><img src="img/secao-projetos/campin-evidencias-mapa-mini.webp" alt="" width="480" height="270" loading="lazy"><span class="visually-hidden">Ampliar: Evidências fotográficas e mapa</span></button></li>
+                                            <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="3"><img src="img/secao-projetos/campin-relatorios-mini.webp" alt="" width="480" height="237" loading="lazy"><span class="visually-hidden">Ampliar: Relatórios e indicadores</span></button></li>
+                                            <li><button type="button" class="miniatura" data-galeria-ref="campin-galeria" data-galeria-indice="4"><img src="img/secao-projetos/campin-mobile-portal-cliente-mini.webp" alt="" width="480" height="263" loading="lazy"><span class="visually-hidden">Ampliar: Interfaces móveis de campo e cliente</span></button></li>
+                                        </ul>
+                                        <p class="nota">Imagens demonstrativas. Dados fictícios, sem relação com operações reais.</p>
+                                    </div>
+                                </div>
+
+                                <div class="destaque-acoes">
+                                    <div class="projeto-links">
+                                        <button type="button" class="btn btn-primario btn-sm" id="campin-video-abrir" aria-haspopup="dialog"><i class="bi bi-play-circle" aria-hidden="true"></i>Assistir demonstração<span class="visually-hidden"> do Campin (vídeo de 22 segundos, sem áudio)</span></button>
+                                        <a href="https://github.com/GuiFurlaneti/ShowcaseCampin/blob/main/docs/Campin_Case_Tecnico_PUBLICO_2026.pdf" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Case técnico em PDF<span class="visually-hidden"> (abre no GitHub em nova aba)</span></a>
+                                        <a href="https://github.com/GuiFurlaneti/ShowcaseCampin" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Showcase no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                    <p class="nota">A demonstração (22 s) percorre dashboard, mapa, campanhas, fotos e relatórios, com dados sensíveis mascarados. Código-fonte privado; o case em PDF (13 páginas) detalha problema, solução e decisões técnicas.</p>
+                                </div>
+
+                                <div class="destaque-detalhes">
+                                    <div>
+                                        <h5 class="rotulo">Funcionalidades</h5>
+                                        <ul class="destaques destaques-colunas">
+                                            <li><i class="bi bi-calendar3" aria-hidden="true"></i>Campanhas com calendário, clientes, lojas e equipes</li>
+                                            <li><i class="bi bi-shield-lock" aria-hidden="true"></i>Autenticação e permissões por perfil verificadas na API</li>
+                                            <li><i class="bi bi-camera" aria-hidden="true"></i>Registro de turnos e fotos pelos promotores em campo</li>
+                                            <li><i class="bi bi-geo-alt" aria-hidden="true"></i>Mapa ao vivo das equipes e dados geográficos com PostGIS</li>
+                                            <li><i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i>Relatórios com exportação em CSV e PDF e fotos em ZIP</li>
+                                            <li><i class="bi bi-person-badge" aria-hidden="true"></i>Portal do cliente com campanhas, evidências e mapa</li>
+                                        </ul>
+                                    </div>
+                                    <div class="destaque-arquitetura">
+                                        <h5 class="rotulo">Arquitetura</h5>
+                                        <p>Frontend em React (PWA) hospedado na Cloudflare, API REST em Node.js com Fastify hospedada no Render e banco PostgreSQL com PostGIS para dados geográficos.</p>
+                                        <ul class="tags" aria-label="Tecnologias">
+                                            <li class="tag">React</li>
+                                            <li class="tag">JavaScript</li>
+                                            <li class="tag">Node.js</li>
+                                            <li class="tag">Fastify</li>
+                                            <li class="tag">PostgreSQL</li>
+                                            <li class="tag">PostGIS</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- WACA: backend real em C#/.NET + interface conceitual (imagens estáticas, frontend não implementado) -->
+                            <article class="destaque destaque--waca carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="waca-titulo" data-carrossel-nome="Waca">
+                                <div class="destaque-topo">
+                                    <div class="destaque-intro">
+                                        <h4 class="destaque-titulo" id="waca-titulo"><span class="destaque-marca"><img src="img/logos-projetos/waca-logo-horizontal-branca.svg" alt="Waca" class="destaque-logotipo waca-logo-escuro" width="720" height="255" loading="lazy" decoding="async"><img src="img/logos-projetos/waca-logo-horizontal-preta.svg" alt="Waca" class="destaque-logotipo waca-logo-claro" width="720" height="255" loading="lazy" decoding="async"></span> <span class="destaque-subtitulo"><span class="visually-hidden">— </span>Gestão de Fundos Coletivos</span></h4>
+                                        <ul class="badges" aria-label="Situação do projeto">
+                                            <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</li>
+                                        </ul>
+                                        <p class="destaque-lead">Plataforma autoral em desenvolvimento para organizar vaquinhas e fundos coletivos. O backend usa C#/.NET 10, arquitetura em camadas, PostgreSQL e autenticação por código de acesso, com foco em regras de negócio, segurança e testes automatizados.</p>
+                                        <ul class="tags" aria-label="Tecnologias">
+                                            <li class="tag">C#</li>
+                                            <li class="tag">.NET 10</li>
+                                            <li class="tag">ASP.NET Core</li>
+                                            <li class="tag">EF Core</li>
+                                            <li class="tag">PostgreSQL</li>
+                                            <li class="tag">Testcontainers</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="destaque-midia">
+                                        <button type="button" class="projeto-imagem-wrap destaque-imagem" id="waca-galeria"
+                                                data-galeria="img/secao-projetos/waca/waca-capa.webp|Visão geral, img/secao-projetos/waca/waca-01-minhas-vaquinhas.webp|Minhas vaquinhas, img/secao-projetos/waca/waca-02-resumo-vaquinha.webp|Resumo da vaquinha, img/secao-projetos/waca/waca-03-convite.webp|Convite individual, img/secao-projetos/waca/waca-04-pagamentos.webp|Pagamentos em análise, img/secao-projetos/waca/waca-05-minha-contribuicao.webp|Minha contribuição"
+                                                data-galeria-nome="Waca (interface conceitual)"
+                                                data-galeria-nota="Interface conceitual: imagens estáticas com valores fictícios. O frontend React ainda não foi implementado."
+                                                aria-label="Ampliar a interface conceitual do Waca (6 imagens)">
+                                            <img src="img/secao-projetos/waca/waca-capa-1200.webp" srcset="img/secao-projetos/waca/waca-capa-1200.webp 1200w, img/secao-projetos/waca/waca-capa.webp 2400w" sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw" alt="Interface conceitual do Waca em três celulares: convite de participante, resumo da vaquinha e contribuição pessoal" class="projeto-imagem" width="1200" height="675" loading="lazy" decoding="async">
+                                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </button>
+                                        <ul class="destaque-miniaturas destaque-miniaturas--retrato" aria-label="Telas conceituais do Waca" data-carrossel-ignorar>
+                                            <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="1"><img src="img/secao-projetos/waca/waca-01-minhas-vaquinhas-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Minhas vaquinhas</span></button></li>
+                                            <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="2"><img src="img/secao-projetos/waca/waca-02-resumo-vaquinha-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Resumo da vaquinha</span></button></li>
+                                            <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="3"><img src="img/secao-projetos/waca/waca-03-convite-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Convite individual</span></button></li>
+                                            <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="4"><img src="img/secao-projetos/waca/waca-04-pagamentos-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Pagamentos em análise</span></button></li>
+                                            <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="5"><img src="img/secao-projetos/waca/waca-05-minha-contribuicao-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Minha contribuição</span></button></li>
+                                        </ul>
+                                        <p class="nota">Interface conceitual: imagens estáticas com valores fictícios. O frontend ainda não foi implementado.</p>
+                                    </div>
+                                </div>
+
+                                <div class="destaque-acoes">
+                                    <div class="projeto-links">
+                                        <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                            </article>
                         </div>
                     </div>
-                </article>
-
-                <!-- OUTROS PROJETOS -->
-                <h3 class="subtitulo reveal" id="outros-projetos-titulo">Outros projetos</h3>
-                <div class="projetos-grid">
-
-                    <!-- CLASSE EVENTOS -->
-                    <article class="projeto-card reveal" aria-labelledby="classe-eventos-titulo">
-                        <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-preview-img-classe-eventos.webp|Página inicial" data-galeria-nome="Classe Eventos" aria-label="Ampliar imagem do site Classe Eventos">
-                            <img src="img/secao-projetos/projeto-preview-img-classe-eventos.webp" alt="Página inicial do site Classe Eventos em um notebook e em um celular" class="projeto-imagem" width="1004" height="572" loading="lazy">
-                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                        </button>
-                        <div class="projeto-info">
-                            <p class="eyebrow"><span class="eyebrow-num">02</span> Site institucional</p>
-                            <h4 class="projeto-nome" id="classe-eventos-titulo">Classe Eventos — Site Institucional</h4>
-                            <ul class="badges" aria-label="Tipo de projeto">
-                                <li class="badge badge-comercial"><i class="bi bi-briefcase" aria-hidden="true"></i>Projeto web comercial</li>
-                            </ul>
-                            <p>Site institucional que desenvolvi para uma agência de eventos, publicado em domínio próprio. Apresenta os serviços e ações já realizadas e leva o visitante a pedir orçamento pelo WhatsApp da equipe comercial, sem backend.</p>
-                            <ul class="destaques">
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>Catálogo de serviços em 9 categorias, com layout responsivo</li>
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>Formulário de orçamento que monta a mensagem e abre o WhatsApp</li>
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>SEO técnico: Open Graph, dados estruturados e sitemap</li>
-                            </ul>
-                            <ul class="tags" aria-label="Tecnologias">
-                                <li class="tag">HTML</li>
-                                <li class="tag">CSS</li>
-                                <li class="tag">JavaScript</li>
-                                <li class="tag">Tailwind CSS</li>
-                            </ul>
-                            <div class="projeto-links">
-                                <a href="https://classeeventos.com.br/" class="link-acao" target="_blank" rel="noopener noreferrer">Ver site<span class="visually-hidden"> (abre em nova aba)</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
-                                <a href="https://github.com/GuiFurlaneti/ClasseEventos" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- TO-DO APP -->
-                    <article class="projeto-card reveal" aria-labelledby="todo-titulo">
-                        <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-preview-img-todo.webp|Lista de tarefas" data-galeria-nome="To-do App" aria-label="Ampliar imagem do To-do App">
-                            <img src="img/secao-projetos/projeto-preview-img-todo.webp" alt="Lista de tarefas do To-do App em um notebook e em um celular" class="projeto-imagem" width="1004" height="572" loading="lazy">
-                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                        </button>
-                        <div class="projeto-info">
-                            <p class="eyebrow"><span class="eyebrow-num">03</span> Aplicação React</p>
-                            <h4 class="projeto-nome" id="todo-titulo">To-do App</h4>
-                            <ul class="badges" aria-label="Tipo de projeto">
-                                <li class="badge badge-autoral"><i class="bi bi-person" aria-hidden="true"></i>Autoral</li>
-                                <li class="badge badge-estudo"><i class="bi bi-book" aria-hidden="true"></i>Projeto de aprendizado</li>
-                            </ul>
-                            <p>Aplicação pessoal de aprendizado em React para organizar tarefas: criar, editar, concluir e excluir, com prioridade, data-limite e dados salvos no navegador.</p>
-                            <ul class="destaques">
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>Componentes com estado e formulário em modal para criar e editar</li>
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>Visões de tarefas do dia, atrasadas, próximas, sem data e concluídas</li>
-                                <li><i class="bi bi-check2" aria-hidden="true"></i>Persistência no navegador com LocalStorage</li>
-                            </ul>
-                            <ul class="tags" aria-label="Tecnologias">
-                                <li class="tag">React</li>
-                                <li class="tag">JavaScript</li>
-                                <li class="tag">CSS</li>
-                                <li class="tag">LocalStorage</li>
-                                <li class="tag">Vite</li>
-                            </ul>
-                            <div class="projeto-links">
-                                <a href="https://guifurlaneti.github.io/todo-app/" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Experimentar projeto<span class="visually-hidden"> (abre a demonstração funcional em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/todo-app" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
-                                <a href="https://www.figma.com/proto/KBx07C30K1jlKpuN8LLEdg/To-do-App--Projeto-Portfolio-?node-id=12-95&amp;p=f&amp;t=NdYVcKZ8eaUeujeG-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo<span class="visually-hidden"> no Figma (abre em nova aba)</span></a>
-                            </div>
-                        </div>
-                    </article>
                 </div>
 
-                <!-- EM DESENVOLVIMENTO -->
-                <h3 class="subtitulo reveal">Em desenvolvimento</h3>
-                <!-- WACA: backend real verificável + interface conceitual (imagens estáticas, frontend não implementado) -->
-                <article class="waca reveal" aria-labelledby="waca-titulo">
-                    <div class="waca-topo">
-                        <div class="waca-intro">
-                            <span class="waca-marca">
-                                <img src="img/logos-projetos/waca-logo-horizontal-branca.svg" alt="" class="waca-logo waca-logo-escuro" width="720" height="255" loading="lazy" decoding="async">
-                                <img src="img/logos-projetos/waca-logo-horizontal-preta.svg" alt="" class="waca-logo waca-logo-claro" width="720" height="255" loading="lazy" decoding="async">
-                            </span>
-                            <p class="eyebrow">Projeto autoral · Backend C#/.NET</p>
-                            <h4 class="waca-titulo" id="waca-titulo">Waca — Gestão de Fundos Coletivos</h4>
-                            <ul class="badges" aria-label="Situação do projeto">
-                                <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</li>
-                                <li class="badge badge-conceito"><i class="bi bi-phone" aria-hidden="true"></i>Interface conceitual</li>
-                            </ul>
-                            <p class="waca-lead">Plataforma autoral em desenvolvimento para organizar vaquinhas e fundos coletivos. O backend usa C#/.NET 10, arquitetura em camadas, PostgreSQL e autenticação por código de acesso, com foco em regras de negócio, segurança e testes automatizados.</p>
-                            <div class="projeto-links">
-                                <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/Waca/blob/main/Waca.Api/Autenticacao/EndpointsDeAutenticacao.cs" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-code-slash" aria-hidden="true"></i>Código de autenticação<span class="visually-hidden"> (abre em nova aba)</span></a>
-                                <a href="https://github.com/GuiFurlaneti/Waca/actions/workflows/dotnet-ci.yml" class="btn btn-secundario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-check2-circle" aria-hidden="true"></i>Testes e CI<span class="visually-hidden"> (abre em nova aba)</span></a>
-                            </div>
+                <!-- OUTROS PROJETOS: carrossel independente -->
+                <div class="carrossel carrossel--outros reveal" data-carrossel role="region" aria-roledescription="carrossel" aria-labelledby="outros-projetos-titulo">
+                    <div class="carrossel-cabecalho">
+                        <h3 class="subtitulo carrossel-titulo" id="outros-projetos-titulo">Outros projetos</h3>
+                        <div class="carrossel-controles">
+                            <span class="carrossel-posicao" aria-hidden="true">1–2 / 4</span>
+                            <button type="button" class="carrossel-seta icon-btn" data-carrossel-anterior aria-controls="outros-trilho" aria-label="Projetos anteriores"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                            <button type="button" class="carrossel-seta icon-btn" data-carrossel-proximo aria-controls="outros-trilho" aria-label="Próximos projetos"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
                         </div>
-
-                        <figure class="waca-midia">
-                            <button type="button" class="projeto-imagem-wrap waca-capa" id="waca-galeria"
-                                    data-galeria="img/secao-projetos/waca/waca-capa.webp|Visão geral, img/secao-projetos/waca/waca-01-minhas-vaquinhas.webp|Minhas vaquinhas, img/secao-projetos/waca/waca-02-resumo-vaquinha.webp|Resumo da vaquinha, img/secao-projetos/waca/waca-03-convite.webp|Convite individual, img/secao-projetos/waca/waca-04-pagamentos.webp|Pagamentos em análise, img/secao-projetos/waca/waca-05-minha-contribuicao.webp|Minha contribuição"
-                                    data-galeria-nome="Waca (interface conceitual)"
-                                    data-galeria-nota="Interface conceitual: imagens estáticas com valores fictícios. O frontend React ainda não foi implementado."
-                                    aria-label="Ampliar a interface conceitual do Waca (6 imagens)">
-                                <img src="img/secao-projetos/waca/waca-capa-1200.webp" srcset="img/secao-projetos/waca/waca-capa-1200.webp 1200w, img/secao-projetos/waca/waca-capa.webp 2400w" sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw" alt="Interface conceitual do Waca em três celulares: convite de participante, resumo da vaquinha e contribuição pessoal" class="projeto-imagem" width="1200" height="675" loading="lazy" decoding="async">
-                                <span class="waca-selo" aria-hidden="true">Interface conceitual</span>
-                                <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                            </button>
-                            <figcaption class="nota">Conceito de interface — frontend ainda não implementado. Imagens estáticas com valores fictícios.</figcaption>
-                        </figure>
                     </div>
+                    <p class="carrossel-intro">Um site comercial, um projeto de estudo e contribuições em equipe. Nos projetos colaborativos, indico qual foi a minha parte: design das interfaces (UI/UX) ou também o código.</p>
+                    <p class="visually-hidden carrossel-anuncio" aria-live="polite" aria-atomic="true"></p>
+                    <div class="carrossel-janela">
+                        <div class="carrossel-trilho" id="outros-trilho">
 
-                    <div class="waca-secao">
-                        <h5 class="waca-secao-titulo">O que já está implementado no backend</h5>
-                        <p class="waca-secao-intro">Evidências verificáveis no repositório público, independentes das imagens conceituais.</p>
-                        <ul class="waca-evidencias">
-                            <li>
-                                <strong><i class="bi bi-diagram-3" aria-hidden="true"></i> Domínio e casos de uso</strong>
-                                <span>Camadas Domain, Application, Infrastructure e Api; modelagem de vaquinhas e participações, com casos de uso para criar e listar as vaquinhas do usuário autenticado.</span>
-                            </li>
-                            <li>
-                                <strong><i class="bi bi-database" aria-hidden="true"></i> Dados e persistência</strong>
-                                <span>Entity Framework Core com PostgreSQL: contextos, mapeamentos e migrations para negócio e identidade, com testes de integração em contêiner (Testcontainers).</span>
-                            </li>
-                            <li>
-                                <strong><i class="bi bi-shield-check" aria-hidden="true"></i> Autenticação e qualidade</strong>
-                                <span>Endpoints HTTP de login por código de acesso, consulta da identidade e encerramento de sessões; cookie de sessão, proteção CSRF, limite de requisições e testes automatizados no CI.</span>
-                            </li>
-                        </ul>
-                    </div>
+                            <!-- CLASSE EVENTOS -->
+                            <article class="projeto-card carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="classe-eventos-titulo" data-carrossel-nome="Classe Eventos">
+                                <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-preview-img-classe-eventos.webp|Página inicial" data-galeria-nome="Classe Eventos" aria-label="Ampliar imagem do site Classe Eventos">
+                                    <img src="img/secao-projetos/projeto-preview-img-classe-eventos.webp" alt="Página inicial do site Classe Eventos em um notebook e em um celular" class="projeto-imagem" width="1004" height="572" loading="lazy">
+                                    <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                </button>
+                                <div class="projeto-info">
+                                    <h4 class="projeto-nome" id="classe-eventos-titulo">Classe Eventos — Site Institucional</h4>
+                                    <ul class="badges" aria-label="Tipo de projeto">
+                                        <li class="badge badge-comercial"><i class="bi bi-briefcase" aria-hidden="true"></i>Projeto web comercial</li>
+                                    </ul>
+                                    <p>Site institucional que desenvolvi para uma agência de eventos, publicado em domínio próprio. Apresenta os serviços e ações já realizadas e leva o visitante a pedir orçamento pelo WhatsApp da equipe comercial, sem backend.</p>
+                                    <ul class="destaques">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>Catálogo de serviços em 9 categorias, com layout responsivo</li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>Formulário de orçamento que monta a mensagem e abre o WhatsApp</li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>SEO técnico: Open Graph, dados estruturados e sitemap</li>
+                                    </ul>
+                                    <ul class="tags" aria-label="Tecnologias">
+                                        <li class="tag">HTML</li>
+                                        <li class="tag">CSS</li>
+                                        <li class="tag">JavaScript</li>
+                                        <li class="tag">Tailwind CSS</li>
+                                    </ul>
+                                    <div class="projeto-links">
+                                        <a href="https://classeeventos.com.br/" class="link-acao" target="_blank" rel="noopener noreferrer">Ver site<span class="visually-hidden"> (abre em nova aba)</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                                        <a href="https://github.com/GuiFurlaneti/ClasseEventos" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                            </article>
 
-                    <div class="waca-secao">
-                        <h5 class="waca-secao-titulo">Interfaces planejadas</h5>
-                        <p class="waca-secao-intro">Conceito de interface aprovado para o Waca, em imagens estáticas com valores fictícios. Selecione uma tela para ampliar.</p>
-                        <ul class="waca-telas" aria-label="Telas conceituais do Waca">
-                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="1"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-01-minhas-vaquinhas-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Minhas vaquinhas</span></button></li>
-                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="2"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-02-resumo-vaquinha-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Resumo da vaquinha</span></button></li>
-                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="3"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-03-convite-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Convite individual</span></button></li>
-                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="4"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-04-pagamentos-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Pagamentos em análise</span></button></li>
-                            <li><button type="button" class="waca-tela" data-galeria-ref="waca-galeria" data-galeria-indice="5"><span class="waca-tela-img"><img src="img/secao-projetos/waca/waca-05-minha-contribuicao-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></span><span class="waca-tela-nome"><span class="visually-hidden">Ampliar tela conceitual: </span>Minha contribuição</span></button></li>
-                        </ul>
-                    </div>
+                            <!-- TO-DO APP -->
+                            <article class="projeto-card carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="todo-titulo" data-carrossel-nome="To-do App">
+                                <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-preview-img-todo.webp|Lista de tarefas" data-galeria-nome="To-do App" aria-label="Ampliar imagem do To-do App">
+                                    <img src="img/secao-projetos/projeto-preview-img-todo.webp" alt="Lista de tarefas do To-do App em um notebook e em um celular" class="projeto-imagem" width="1004" height="572" loading="lazy">
+                                    <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                </button>
+                                <div class="projeto-info">
+                                    <h4 class="projeto-nome" id="todo-titulo">To-do App</h4>
+                                    <ul class="badges" aria-label="Tipo de projeto">
+                                        <li class="badge badge-autoral"><i class="bi bi-person" aria-hidden="true"></i>Autoral</li>
+                                        <li class="badge badge-estudo"><i class="bi bi-book" aria-hidden="true"></i>Projeto de aprendizado</li>
+                                    </ul>
+                                    <p>Aplicação pessoal de aprendizado em React para organizar tarefas: criar, editar, concluir e excluir, com prioridade, data-limite e dados salvos no navegador.</p>
+                                    <ul class="destaques">
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>Componentes com estado e formulário em modal para criar e editar</li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>Visões de tarefas do dia, atrasadas, próximas, sem data e concluídas</li>
+                                        <li><i class="bi bi-check2" aria-hidden="true"></i>Persistência no navegador com LocalStorage</li>
+                                    </ul>
+                                    <ul class="tags" aria-label="Tecnologias">
+                                        <li class="tag">React</li>
+                                        <li class="tag">JavaScript</li>
+                                        <li class="tag">CSS</li>
+                                        <li class="tag">LocalStorage</li>
+                                        <li class="tag">Vite</li>
+                                    </ul>
+                                    <div class="projeto-links">
+                                        <a href="https://guifurlaneti.github.io/todo-app/" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Experimentar projeto<span class="visually-hidden"> (abre a demonstração funcional em nova aba)</span></a>
+                                        <a href="https://github.com/GuiFurlaneti/todo-app" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                        <a href="https://www.figma.com/proto/KBx07C30K1jlKpuN8LLEdg/To-do-App--Projeto-Portfolio-?node-id=12-95&amp;p=f&amp;t=NdYVcKZ8eaUeujeG-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo<span class="visually-hidden"> no Figma (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                            </article>
 
-                    <div class="waca-rodape">
-                        <p class="projeto-status"><strong>Status:</strong> backend em desenvolvimento, validado por testes automatizados e ainda sem aplicação pública. O código de acesso só é entregue no ambiente de desenvolvimento, e os casos de uso de vaquinhas ainda não têm endpoints HTTP. <strong>Próxima etapa:</strong> expor esses casos de uso pela API.</p>
-                        <ul class="tags" aria-label="Tecnologias">
-                            <li class="tag">C#</li>
-                            <li class="tag">.NET 10</li>
-                            <li class="tag">ASP.NET Core</li>
-                            <li class="tag">EF Core</li>
-                            <li class="tag">PostgreSQL</li>
-                            <li class="tag">Testcontainers</li>
-                        </ul>
-                    </div>
-                </article>
+                            <!-- MENU DIGITAL (colaborativo: minha parte foi UI/UX) -->
+                            <article class="projeto-card carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="menu-digital-titulo" data-carrossel-nome="Menu Digital">
+                                <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-tela-menu-2024.webp|Tela da interface (2024)" data-galeria-nome="Menu Digital" data-galeria-nota="Recorte da tela da interface em 2024. Conteúdo de exemplo." aria-label="Ampliar tela do Menu Digital (2024)">
+                                    <img src="img/secao-projetos/projeto-tela-menu-2024.webp" alt="Tela do cardápio digital com categorias de produtos e lista de lanches" class="projeto-imagem projeto-tela" width="633" height="369" loading="lazy">
+                                    <span class="midia-legenda" aria-hidden="true">Interface · 2024</span>
+                                    <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                </button>
+                                <div class="projeto-info">
+                                    <h4 class="projeto-nome" id="menu-digital-titulo">Menu Digital</h4>
+                                    <ul class="badges" aria-label="Tipo de projeto">
+                                        <li class="badge badge-colaborativo"><i class="bi bi-people" aria-hidden="true"></i>Colaborativo</li>
+                                    </ul>
+                                    <p class="participacao"><span class="participacao-rotulo">Minha parte</span> <span class="papel papel-design">UI/UX</span></p>
+                                    <p>Cardápio digital para bares e restaurantes, desenvolvido em ASP.NET Core MVC por outro integrante da equipe. Minha participação: design das interfaces e protótipo navegável no Figma.</p>
+                                    <div class="projeto-links">
+                                        <a href="https://www.figma.com/proto/KinpJbrXk99AirzhI2GDlh/Menu-Digital---Prot%C3%B3tipo?node-id=1-2&amp;p=f&amp;t=el5knHteCfYNrofS-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo no Figma<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                            </article>
 
-                <!-- CONTRIBUIÇÕES EM PROJETOS COLABORATIVOS -->
-                <h3 class="subtitulo reveal">Contribuições em projetos colaborativos</h3>
-                <p class="subtitulo-intro reveal">Projetos em equipe. Em cada um, indico se a minha parte foi o design das interfaces (UI/UX) ou também o código.</p>
-                <ul class="contribuicoes-lista">
-                    <li class="contribuicao reveal">
-                        <button type="button" class="projeto-imagem-wrap contribuicao-midia" data-galeria="img/secao-projetos/projeto-tela-menu-2024.webp|Tela da interface (2024)" data-galeria-nome="Menu Digital" data-galeria-nota="Recorte da tela da interface em 2024. Conteúdo de exemplo." aria-label="Ampliar tela do Menu Digital (2024)">
-                            <img src="img/secao-projetos/projeto-tela-menu-2024.webp" alt="Tela do cardápio digital com categorias de produtos e lista de lanches" class="projeto-imagem projeto-tela" width="633" height="369" loading="lazy">
-                            <span class="midia-legenda" aria-hidden="true">Interface · 2024</span>
-                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                        </button>
-                        <div class="contribuicao-info">
-                            <div class="projeto-titulo">
-                                <h4 class="projeto-nome">Menu Digital</h4>
-                                <span class="badge badge-colaborativo"><i class="bi bi-people" aria-hidden="true"></i>Colaborativo</span>
-                            </div>
-                            <p class="participacao"><span class="participacao-rotulo">Minha parte</span> <span class="papel papel-design">UI/UX</span></p>
-                            <p>Cardápio digital para bares e restaurantes, desenvolvido em ASP.NET Core MVC por outro integrante da equipe. Minha participação: design das interfaces e protótipo navegável no Figma.</p>
-                            <div class="projeto-links">
-                                <a href="https://www.figma.com/proto/KinpJbrXk99AirzhI2GDlh/Menu-Digital---Prot%C3%B3tipo?node-id=1-2&amp;p=f&amp;t=el5knHteCfYNrofS-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo no Figma<span class="visually-hidden"> (abre em nova aba)</span></a>
-                            </div>
+                            <!-- ALUGA SIMPLES (colaborativo: UI/UX em 2024 e frontend na V2) -->
+                            <article class="projeto-card carrossel-item" role="group" aria-roledescription="projeto" aria-labelledby="aluga-titulo" data-carrossel-nome="Aluga Simples">
+                                <button type="button" class="projeto-imagem-wrap projeto-midia" data-galeria="img/secao-projetos/projeto-tela-aluga-2024.webp|Tela da interface (versão 2024)" data-galeria-nome="Aluga Simples" data-galeria-nota="Versão 2024. A V2 não está representada nesta imagem. Conteúdo de exemplo." aria-label="Ampliar tela do Aluga Simples (versão 2024, não representa a V2)">
+                                    <img src="img/secao-projetos/projeto-tela-aluga-2024.webp" alt="Tela da versão 2024 do Aluga Simples com calendário de julho de 2024 e formulário de reserva" class="projeto-imagem projeto-tela" width="633" height="369" loading="lazy">
+                                    <span class="midia-legenda" aria-hidden="true">Versão 2024 · não é a V2</span>
+                                    <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                </button>
+                                <div class="projeto-info">
+                                    <h4 class="projeto-nome" id="aluga-titulo">Aluga Simples — UI/UX e Desenvolvimento Frontend</h4>
+                                    <ul class="badges" aria-label="Tipo de projeto">
+                                        <li class="badge badge-colaborativo"><i class="bi bi-people" aria-hidden="true"></i>Colaborativo</li>
+                                        <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>V2 em desenvolvimento</li>
+                                    </ul>
+                                    <p class="participacao"><span class="participacao-rotulo">Minha parte</span> <span class="papel papel-design">UI/UX · 2024</span> <span class="papel papel-codigo">Frontend · V2</span></p>
+                                    <p>Plataforma de reservas de espaços para eventos. Em 2024, fiz o design das interfaces e o protótipo navegável no Figma.</p>
+                                    <p>Na V2, contribuí no frontend com Next.js, React e Zod: formulários validados do painel administrativo para editar conteúdo, tema, fotos, vídeos, contato e avaliações do site, por enquanto com dados simulados no navegador. Backend e banco de dados são de outros integrantes da equipe.</p>
+                                    <ul class="tags" aria-label="Tecnologias da minha parte">
+                                        <li class="tag">Figma</li>
+                                        <li class="tag">Next.js</li>
+                                        <li class="tag">React</li>
+                                        <li class="tag">Zod</li>
+                                    </ul>
+                                    <div class="projeto-links">
+                                        <a href="https://www.figma.com/proto/ZG0IL5wVU2Fgjo6mi3DUB2/Aluga-Simples---Prot%C3%B3tipo?t=uKsnKnfeQggtnfJI-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;node-id=1-2" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo no Figma (2024)<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                    </div>
+                                </div>
+                            </article>
                         </div>
-                    </li>
-                    <li class="contribuicao reveal">
-                        <button type="button" class="projeto-imagem-wrap contribuicao-midia" data-galeria="img/secao-projetos/projeto-tela-aluga-2024.webp|Tela da interface (versão 2024)" data-galeria-nome="Aluga Simples" data-galeria-nota="Versão 2024. A V2 não está representada nesta imagem. Conteúdo de exemplo." aria-label="Ampliar tela do Aluga Simples (versão 2024, não representa a V2)">
-                            <img src="img/secao-projetos/projeto-tela-aluga-2024.webp" alt="Tela da versão 2024 do Aluga Simples com calendário de julho de 2024 e formulário de reserva" class="projeto-imagem projeto-tela" width="633" height="369" loading="lazy">
-                            <span class="midia-legenda" aria-hidden="true">Versão 2024 · não é a V2</span>
-                            <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
-                        </button>
-                        <div class="contribuicao-info">
-                            <div class="projeto-titulo">
-                                <h4 class="projeto-nome">Aluga Simples — UI/UX e Desenvolvimento Frontend</h4>
-                            </div>
-                            <ul class="badges" aria-label="Tipo de projeto">
-                                <li class="badge badge-colaborativo"><i class="bi bi-people" aria-hidden="true"></i>Colaborativo</li>
-                                <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>V2 em desenvolvimento</li>
-                            </ul>
-                            <p class="participacao"><span class="participacao-rotulo">Minha parte</span> <span class="papel papel-design">UI/UX · 2024</span> <span class="papel papel-codigo">Frontend · V2</span></p>
-                            <p>Plataforma de reservas de espaços para eventos. Em 2024, fiz o design das interfaces e o protótipo navegável no Figma.</p>
-                            <p>Na V2, contribuí no frontend com Next.js, React e Zod: formulários validados do painel administrativo para editar conteúdo, tema, fotos, vídeos, contato e avaliações do site, por enquanto com dados simulados no navegador. Backend e banco de dados são de outros integrantes da equipe.</p>
-                            <ul class="tags" aria-label="Tecnologias da minha parte">
-                                <li class="tag">Figma</li>
-                                <li class="tag">Next.js</li>
-                                <li class="tag">React</li>
-                                <li class="tag">Zod</li>
-                            </ul>
-                            <div class="projeto-links">
-                                <a href="https://www.figma.com/proto/ZG0IL5wVU2Fgjo6mi3DUB2/Aluga-Simples---Prot%C3%B3tipo?t=uKsnKnfeQggtnfJI-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;node-id=1-2" class="link-acao" target="_blank" rel="noopener noreferrer"><i class="bi bi-vector-pen" aria-hidden="true"></i> Protótipo no Figma (2024)<span class="visually-hidden"> (abre em nova aba)</span></a>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -680,6 +668,7 @@
     <script src="js/nav-active.js?v=22"></script>
     <script src="js/curriculo-tabs.js?v=21"></script>
     <script src="js/scroll-animation.js?v=21"></script>
+    <script src="js/projetos-carrossel.js?v=1"></script>
     <script src="js/projeto-lightbox.js?v=21"></script>
     <script src="js/campin-video.js?v=2"></script>
     <script src="js/mobile-menu.js?v=21"></script>
