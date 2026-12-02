@@ -934,30 +934,23 @@ body.light-mode .waca-logo-escuro { display: none; }
 }
 .projeto-card:hover { border-color: var(--border-strong); }
 
+/* Capas dos cards: mockups completos (fundo, aparelhos e sombra próprios). A imagem ocupa
+   toda a área de mídia, sem moldura interna nem sombra extra; os cantos vêm do card. */
 .projeto-midia {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: clamp(1rem, 0.6rem + 1.6vw, 1.75rem);
-  border-bottom: 1px solid var(--border);
-  background:
-    radial-gradient(90% 90% at 50% 0%, var(--accent-soft), transparent 70%),
-    var(--surface-2);
   overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
 }
-.projeto-midia .projeto-imagem { filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.28)); }
-/* Telas recortadas (sem moldura de dispositivo): cantos e borda próprios */
-.projeto-midia .projeto-tela {
-  border: 1px solid var(--border);
-  border-radius: var(--r-sm);
-  filter: none;
-  box-shadow: var(--shadow-media);
-}
-/* Legenda abaixo da tela, sem cobrir a imagem */
+.projeto-midia .projeto-imagem { display: block; width: 100%; height: auto; object-fit: contain; }
+.projeto-midia:hover .projeto-imagem { transform: scale(1.015); }
+/* Áreas livres comuns às quatro composições: o canto superior direito (acima do celular)
+   e a faixa inferior (abaixo dos aparelhos). Ícone e legenda ficam nelas, sem cobrir as telas. */
+.projeto-midia .zoom-icone { top: 12px; bottom: auto; }
+/* Legenda discreta sobre a faixa inferior esquerda da imagem */
 .midia-legenda {
-  display: inline-block;
-  margin-top: 0.85rem;
+  position: absolute;
+  left: 12px;
+  bottom: 8px;
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--border-strong);
   border-radius: 6px;
@@ -1377,7 +1370,8 @@ body.light-mode .waca-logo-escuro { display: none; }
   .destaques li:first-child { border-top: 0; padding-top: 0; }
   .destaques li:last-child { padding-bottom: 0; }
 
-  .projeto-midia { padding: 0.85rem; }
+  .midia-legenda { left: 8px; bottom: 4px; padding: 0.1rem 0.45rem; font-size: 0.6rem; }
+  .projeto-midia .zoom-icone { top: 8px; right: 8px; }
   .projeto-info { padding: 1.15rem; }
   .projeto-info .projeto-links { padding-top: 1.15rem; }
 
