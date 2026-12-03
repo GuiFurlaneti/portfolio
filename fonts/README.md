@@ -22,7 +22,11 @@ f670d7f26b244bebf698ffe23be6093afcecb1f343caa44db5f3fa93da5d7f67  bootstrap-icon
 441e94e11f1946a9db107d7a53365bbf1c87c71d9dc08ddaa27f5469dab186c9  LICENSE-bootstrap-icons.txt
 ```
 
-Para conferir: `sha256sum fonts/*` (Git Bash) ou `Get-FileHash fonts\* -Algorithm SHA256` (PowerShell).
+Para conferir: `sha256sum fonts/*.woff2` (Git Bash) ou `Get-FileHash fonts\*.woff2 -Algorithm SHA256` (PowerShell). Os `.woff2` são binários e têm o mesmo hash em qualquer máquina. Os hashes dos `.txt` valem para fim de linha LF (como estão no repositório): num checkout do Windows com `core.autocrlf=true` eles viram CRLF e o hash muda, sem alteração no texto.
+
+Para o subconjunto de ícones, a verificação mais completa é `py ferramentas/icones/gerar_icones.py --verificar`. Ela refaz o arquivo a partir do pacote oficial e o compara byte a byte com o versionado.
+
+**Detalhe técnico do subconjunto:** o `woff2` oficial registra `xMin=0` e `lsb=0` em glifos cujo desenho começa depois de x=0. O gerador preserva essas caixas (`recalcBBoxes=False`). Recalculá-las (o padrão do fontTools) desloca alguns ícones para a esquerda na renderização. Com as caixas preservadas, os 46 ícones renderizam pixel a pixel iguais aos da fonte completa, testado em 8 tamanhos e 2 densidades de tela.
 
 O pacote `bootstrap-icons-1.10.5.tgz` é validado pelo gerador com o `dist.integrity` publicado no registro npm (`sha512-oSX26F37…YD0jQ==`). O CSS desse pacote é o mesmo que o site usava do jsDelivr (SRI `sha384-Ay26V7L8…uEcQQLDuhfN`).
 
