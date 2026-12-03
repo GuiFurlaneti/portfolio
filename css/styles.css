@@ -835,7 +835,7 @@ body.light-mode .waca-logo-escuro { display: none; }
 .destaque-acoes .projeto-links { flex: 0 1 auto; min-width: 0; margin-top: 0; }
 .destaque-acoes .nota { flex: 1 1 18rem; max-width: 62ch; margin: 0; }
 
-/* Campin: Funcionalidades e Arquitetura (pertencem só ao slide do Campin) */
+/* Funcionalidades e Arquitetura, dentro dos detalhes técnicos de cada projeto */
 .destaque-detalhes {
   display: grid;
   gap: 2rem;
@@ -858,11 +858,58 @@ body.light-mode .waca-logo-escuro { display: none; }
   .destaque-acoes .projeto-links { flex-wrap: nowrap; }
 }
 
-/* 9. CARROSSEL (Projetos principais e Outros projetos)
+/* Projetos principais em coluna: Campin e depois Waca, sem carrossel */
+.principais > .principais-titulo { margin: 0 0 1.5rem; }
+.principais-lista { display: grid; gap: clamp(1.25rem, 0.8rem + 1.5vw, 2rem); }
+.principais + .carrossel { margin-top: clamp(3.5rem, 2.5rem + 3vw, 5rem); }
+
+/* Tecnologias principais em uma linha discreta. Quando a lista quebra, o separador do
+   primeiro item de cada linha fica na margem negativa e é recortado: nenhum "·" sobra
+   sozinho no início de uma linha. O separador é decorativo (texto alternativo vazio). */
+.destaque-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0;
+  margin: 1.25rem 0 0 -1.1rem;
+  padding: 0;
+  list-style: none;
+  clip-path: inset(0 0 0 1.1rem);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+.destaque-stack li { position: relative; padding-left: 1.1rem; white-space: nowrap; }
+.destaque-stack li::before {
+  content: "·";
+  content: "·" / "";
+  position: absolute;
+  left: 0;
+  width: 1.1rem;
+  color: var(--text-3);
+  text-align: center;
+}
+
+/* Detalhes técnicos: <details> nativo, fechado por padrão. O rótulo visível (e o nome
+   acessível) muda entre "Ver" e "Ocultar"; o estado expandido vem do próprio <summary>. */
+.destaque-mais {
+  margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.25rem);
+  padding-top: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+  border-top: 1px solid var(--border);
+}
+.destaque-mais > summary { width: fit-content; list-style: none; }
+.destaque-mais > summary::-webkit-details-marker { display: none; }
+.destaque-mais > summary:hover { transform: none; }
+.destaque-mais > summary i { transition: transform var(--t-fast); }
+.destaque-mais[open] > summary i { transform: rotate(180deg); }
+.destaque-mais-aberto,
+.destaque-mais[open] .destaque-mais-fechado { display: none; }
+.destaque-mais[open] .destaque-mais-aberto { display: inline; }
+.destaque-mais .destaque-detalhes { margin-top: 1.5rem; padding-top: 0; border-top: 0; }
+
+/* 9. CARROSSEL (Outros projetos)
    Sem JS, os itens aparecem em coluna; com JS (.carrossel--ativo), em trilho horizontal.
    ------------------------------------------------------------------------ */
 .carrossel { --por-vez: 1; --vao: 1.5rem; }
-.carrossel + .carrossel { margin-top: clamp(3.5rem, 2.5rem + 3vw, 5rem); }
 
 .carrossel-cabecalho {
   display: flex;
@@ -1348,7 +1395,7 @@ body.light-mode .waca-logo-escuro { display: none; }
   /* Projetos: as miniaturas viram uma faixa rolável, com alvos de toque confortáveis;
      o selo de ampliar fica no canto superior (só fundo), sem cobrir os aparelhos. */
   .carrossel { --vao: 1rem; }
-  .carrossel + .carrossel { margin-top: 2.75rem; }
+  .principais + .carrossel { margin-top: 2.75rem; }
   .destaque-miniaturas {
     display: flex;
     gap: 0.5rem;
