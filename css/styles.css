@@ -37,7 +37,6 @@
 
   /* Selos */
   --badge-autoral: #4DBDFF;
-  --badge-uso-real: #3DDC97;
   --badge-comercial: #FFB347;
   --badge-colaborativo: #B9A3FF;
   --badge-dev: #FFD166;
@@ -84,7 +83,6 @@ body.light-mode {
   --mono-invert: none;
 
   --badge-autoral: #0058B8;
-  --badge-uso-real: #0A6E44;
   --badge-comercial: #8A4B00;
   --badge-colaborativo: #5B35C2;
   --badge-dev: #7A5600;
@@ -191,7 +189,6 @@ a { color: var(--accent); }
   border-radius: 2px;
   background: currentColor;
 }
-.eyebrow-num { color: var(--text-3); }
 
 .rotulo {
   margin: 0 0 1rem;
@@ -286,7 +283,6 @@ a { color: var(--accent); }
   white-space: nowrap;
 }
 .badge-autoral { color: var(--badge-autoral); }
-.badge-uso-real { color: var(--badge-uso-real); }
 .badge-comercial { color: var(--badge-comercial); }
 .badge-colaborativo { color: var(--badge-colaborativo); }
 .badge-dev { color: var(--badge-dev); }
@@ -508,16 +504,6 @@ body.light-mode #icon-sun { display: inline; }
 }
 .hero-nome span { display: block; }
 .hero-nome-destaque { color: var(--accent); }
-
-.hero-frase {
-  max-width: 24ch;
-  margin: 0 0 1.25rem;
-  color: var(--text-2);
-  font-size: clamp(1.2rem, 1rem + 0.9vw, 1.6rem);
-  font-weight: 500;
-  line-height: 1.35;
-  letter-spacing: -0.015em;
-}
 
 .hero-stack {
   display: flex;
@@ -1254,7 +1240,6 @@ body.light-mode .waca-logo-escuro { display: none; }
   background: var(--surface);
   box-shadow: var(--shadow-card);
 }
-.habilidades-estudo { border-style: dashed; border-color: var(--border-strong); }
 .habilidades-titulo {
   display: flex;
   flex-wrap: wrap;
