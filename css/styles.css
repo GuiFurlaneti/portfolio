@@ -5,6 +5,100 @@
    (azul #0062CC no modo claro, para contraste AA)
    ========================================================================== */
 
+/* 0. FONTES LOCAIS
+   Manrope 400–800 (variável, Google Fonts v23, SIL OFL 1.1: fonts/OFL-manrope.txt).
+   Mesmos arquivos e unicode-range servidos pelo Google Fonts; o navegador baixa
+   só o subconjunto de que precisa (português usa apenas o "latin").
+   Origem, versões e como atualizar: fonts/README.md.
+   ------------------------------------------------------------------------ */
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/manrope-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/manrope-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ICONES:INICIO — gerado por ferramentas/icones/gerar_icones.py; não editar à mão.
+   Bootstrap Icons 1.10.5 (MIT, fonts/LICENSE-bootstrap-icons.txt): 46 ícones usados no site. */
+@font-face {
+  font-display: block;
+  font-family: "bootstrap-icons";
+  src: url("../fonts/bootstrap-icons-subset.woff2") format("woff2");
+}
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.bi-arrow-down-right::before { content: "\f123"; }
+.bi-arrow-left-right::before { content: "\f12b"; }
+.bi-arrow-up::before { content: "\f148"; }
+.bi-arrow-up-right::before { content: "\f144"; }
+.bi-arrows-angle-expand::before { content: "\f14a"; }
+.bi-behance::before { content: "\f65c"; }
+.bi-book::before { content: "\f194"; }
+.bi-box-arrow-right::before { content: "\f1c3"; }
+.bi-box-arrow-up-right::before { content: "\f1c5"; }
+.bi-box-seam::before { content: "\f1c7"; }
+.bi-boxes::before { content: "\f685"; }
+.bi-briefcase::before { content: "\f1cc"; }
+.bi-calendar3::before { content: "\f214"; }
+.bi-camera::before { content: "\f220"; }
+.bi-cash-coin::before { content: "\f632"; }
+.bi-check2::before { content: "\f272"; }
+.bi-check2-square::before { content: "\f271"; }
+.bi-chevron-down::before { content: "\f282"; }
+.bi-chevron-left::before { content: "\f284"; }
+.bi-chevron-right::before { content: "\f285"; }
+.bi-code-slash::before { content: "\f2c6"; }
+.bi-collection::before { content: "\f2cc"; }
+.bi-database::before { content: "\f8c4"; }
+.bi-database-gear::before { content: "\f8bf"; }
+.bi-download::before { content: "\f30a"; }
+.bi-envelope::before { content: "\f32f"; }
+.bi-file-earmark-bar-graph::before { content: "\f35a"; }
+.bi-file-earmark-pdf::before { content: "\f63e"; }
+.bi-gear-wide-connected::before { content: "\f3e3"; }
+.bi-geo-alt::before { content: "\f3e8"; }
+.bi-github::before { content: "\f3ed"; }
+.bi-hourglass-split::before { content: "\f41f"; }
+.bi-key::before { content: "\f44f"; }
+.bi-linkedin::before { content: "\f472"; }
+.bi-list::before { content: "\f479"; }
+.bi-moon-stars::before { content: "\f496"; }
+.bi-mortarboard::before { content: "\f6fe"; }
+.bi-people::before { content: "\f4d0"; }
+.bi-person::before { content: "\f4e1"; }
+.bi-person-badge::before { content: "\f4d3"; }
+.bi-play-circle::before { content: "\f4f3"; }
+.bi-shield-lock::before { content: "\f538"; }
+.bi-sun::before { content: "\f5a2"; }
+.bi-vector-pen::before { content: "\f604"; }
+.bi-whatsapp::before { content: "\f618"; }
+.bi-x-lg::before { content: "\f659"; }
+/* ICONES:FIM */
+
 /* 1. TOKENS
    ------------------------------------------------------------------------ */
 :root {
