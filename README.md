@@ -1,6 +1,6 @@
 # Portfólio — Guilherme Furlaneti
 
-Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com experiência prática em **React, Node.js/Fastify e PostgreSQL** e estudos em C# e .NET. Reúne apresentação, projetos, currículo e contatos.
+Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com experiência prática em **React, Node.js/Fastify e PostgreSQL**. Guilherme desenvolveu o **backend original do Waca em C#/.NET**, com arquitetura em camadas, autenticação, persistência e testes automatizados. O site reúne apresentação, projetos, currículo e contatos.
 
 **Site publicado:** [guifurlaneti.github.io/portfolio](https://guifurlaneti.github.io/portfolio/)
 
@@ -14,11 +14,12 @@ Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com expe
 
 - **Início:** nome, cargo-alvo, stack e atalhos para projetos, currículo, GitHub e LinkedIn.
 - **Sobre:** formação, objetivo profissional e contexto do trabalho atual.
-- **Projetos:**
-  - **Campin** (projeto principal): plataforma de gestão operacional com React, Node.js/Fastify e PostgreSQL/PostGIS. Galeria com 5 telas demonstrativas (dashboard, campanhas, evidências e mapa, relatórios e interfaces móveis). O código é privado; o card leva ao [showcase público](https://github.com/GuiFurlaneti/ShowcaseCampin) e ao case técnico em PDF hospedado nele.
+- **Projetos principais:**
+  - **Campin:** plataforma de gestão operacional com React, Node.js/Fastify e PostgreSQL/PostGIS. Galeria com 5 telas demonstrativas (dashboard, campanhas, evidências e mapa, relatórios e interfaces móveis). O código é privado; o card leva ao [showcase público](https://github.com/GuiFurlaneti/ShowcaseCampin) e ao case técnico em PDF hospedado nele.
+  - **Waca:** gestão de fundos coletivos. Guilherme criou a arquitetura e o [backend original em C#/.NET](https://github.com/GuiFurlaneti/Waca). Leandro Sampaio deu continuidade ao projeto no beta fechado, com interface em React, ampliação da API, arrecadações, rateio de despesas e acertos.
+- **Outros projetos:**
   - **Classe Eventos:** site institucional comercial, com pedido de orçamento enviado pelo WhatsApp.
   - **To-do App:** projeto pessoal de aprendizado em React, com dados salvos no navegador.
-  - **Waca:** gestão de fundos coletivos. Guilherme criou a arquitetura e o [backend original em C#/.NET](https://github.com/GuiFurlaneti/Waca). Leandro Sampaio deu continuidade ao projeto no beta fechado, com interface em React, ampliação da API, arrecadações, rateio de despesas e acertos.
   - **Contribuições em projetos colaborativos:** Menu Digital (UI/UX) e Aluga Simples (UI/UX em 2024 e contribuição frontend na V2).
 - **Currículo:** abas de Experiências, Educação e Habilidades.
 - **Contato:** e-mail, LinkedIn, GitHub, WhatsApp e Behance.
