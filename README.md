@@ -18,7 +18,7 @@ Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com expe
   - **Campin** (projeto principal): plataforma de gestão operacional com React, Node.js/Fastify e PostgreSQL/PostGIS. Galeria com 5 telas demonstrativas (dashboard, campanhas, evidências e mapa, relatórios e interfaces móveis). O código é privado; o card leva ao [showcase público](https://github.com/GuiFurlaneti/ShowcaseCampin) e ao case técnico em PDF hospedado nele.
   - **Classe Eventos:** site institucional comercial, com pedido de orçamento enviado pelo WhatsApp.
   - **To-do App:** projeto pessoal de aprendizado em React, com dados salvos no navegador.
-  - **Waca:** projeto backend .NET em desenvolvimento (estrutura em camadas e primeiras entidades).
+  - **Waca:** gestão de fundos coletivos. Guilherme criou a arquitetura e o [backend original em C#/.NET](https://github.com/GuiFurlaneti/Waca). Leandro Sampaio deu continuidade ao projeto no beta fechado, com interface em React, ampliação da API, arrecadações, rateio de despesas e acertos.
   - **Contribuições em projetos colaborativos:** Menu Digital (UI/UX) e Aluga Simples (UI/UX em 2024 e contribuição frontend na V2).
 - **Currículo:** abas de Experiências, Educação e Habilidades.
 - **Contato:** e-mail, LinkedIn, GitHub, WhatsApp e Behance.

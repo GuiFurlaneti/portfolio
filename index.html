@@ -114,7 +114,7 @@
                 <div class="sobre-texto">
                     <h2 class="secao-titulo" id="sobre-titulo">Sobre mim</h2>
                     <p class="sobre-lead">Sou estudante de Análise e Desenvolvimento de Sistemas na UNICID e desenvolvo aplicações web com React, Node.js/Fastify e PostgreSQL.</p>
-                    <p>Idealizei o Campin a partir de necessidades reais da empresa onde trabalho, atuando no frontend, na API e no banco de dados. Também desenvolvo o backend do Waca em C#/.NET, aplicando arquitetura em camadas, autenticação, persistência e testes automatizados.</p>
+                    <p>Idealizei o Campin a partir de necessidades reais da empresa onde trabalho, atuando no frontend, na API e no banco de dados. Também desenvolvi o backend original do Waca em C#/.NET, com arquitetura em camadas, autenticação, persistência e testes automatizados.</p>
                 </div>
                 <dl class="sobre-fatos">
                     <div class="fato">
@@ -225,7 +225,7 @@
                                 </details>
                             </article>
 
-                            <!-- WACA: backend real em C#/.NET + interface conceitual (imagens estáticas, frontend não implementado) -->
+                            <!-- WACA: backend original e evolução colaborativa -->
                             <article class="destaque destaque--waca" aria-labelledby="waca-titulo">
                                 <div class="destaque-topo">
                                     <div class="destaque-intro">
@@ -233,9 +233,10 @@
                                         <ul class="badges" aria-label="Situação do projeto">
                                             <li class="badge badge-dev"><i class="bi bi-hourglass-split" aria-hidden="true"></i>Em desenvolvimento</li>
                                         </ul>
-                                        <p class="destaque-lead">Projeto autoral de gestão de fundos coletivos, com backend em desenvolvimento utilizando C#/.NET 10, ASP.NET Core, Entity Framework Core e PostgreSQL.</p>
-                                        <p>Sou responsável pela arquitetura, modelagem das regras de negócio, autenticação, persistência e testes automatizados. O backend já possui funcionalidades implementadas e testadas, incluindo autenticação e sessões persistidas.</p>
-                                        <ul class="destaque-stack" aria-label="Tecnologias principais">
+                                        <p class="destaque-lead">O Waca ajuda grupos a organizar arrecadações, dividir despesas e acompanhar valores a pagar e a receber.</p>
+                                        <p>Idealizei o Waca e desenvolvi a arquitetura e o backend original em C#/.NET, com autenticação por código temporário, sessões persistidas, PostgreSQL e testes automatizados.</p>
+                                        <p>Leandro Sampaio deu continuidade ao projeto no beta fechado, com uma interface em React, ampliação da API e novos fluxos financeiros.</p>
+                                        <ul class="destaque-stack" aria-label="Tecnologias do backend original">
                                             <li>C#</li>
                                             <li>.NET 10</li>
                                             <li>ASP.NET Core</li>
@@ -247,53 +248,47 @@
                                     <div class="destaque-midia">
                                         <button type="button" class="projeto-imagem-wrap destaque-imagem" id="waca-galeria"
                                                 data-galeria="img/secao-projetos/waca/waca-capa.webp|Visão geral, img/secao-projetos/waca/waca-01-minhas-vaquinhas.webp|Minhas vaquinhas, img/secao-projetos/waca/waca-02-resumo-vaquinha.webp|Resumo da vaquinha, img/secao-projetos/waca/waca-03-convite.webp|Convite individual, img/secao-projetos/waca/waca-04-pagamentos.webp|Pagamentos em análise, img/secao-projetos/waca/waca-05-minha-contribuicao.webp|Minha contribuição"
-                                                data-galeria-nome="Waca (interface conceitual)"
-                                                data-galeria-nota="Imagens demonstrativas. Dados fictícios."
-                                                aria-label="Ampliar a interface conceitual do Waca (6 imagens)">
+                                                data-galeria-nome="Waca (conceito da versão original)"
+                                                data-galeria-nota="Telas conceituais da versão original, com dados fictícios."
+                                                aria-label="Ampliar o conceito da versão original do Waca (6 imagens)">
                                             <img src="img/secao-projetos/waca/waca-capa-1200.webp" srcset="img/secao-projetos/waca/waca-capa-1200.webp 1200w, img/secao-projetos/waca/waca-capa.webp 2400w" sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw" alt="Interface conceitual do Waca em três celulares: convite de participante, resumo da vaquinha e contribuição pessoal" class="projeto-imagem" width="1200" height="675" loading="lazy" decoding="async">
                                             <span class="zoom-icone" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
                                         </button>
-                                        <ul class="destaque-miniaturas destaque-miniaturas--retrato" aria-label="Telas conceituais do Waca">
+                                        <ul class="destaque-miniaturas destaque-miniaturas--retrato" aria-label="Telas conceituais da versão original do Waca">
                                             <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="1"><img src="img/secao-projetos/waca/waca-01-minhas-vaquinhas-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Minhas vaquinhas</span></button></li>
                                             <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="2"><img src="img/secao-projetos/waca/waca-02-resumo-vaquinha-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Resumo da vaquinha</span></button></li>
                                             <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="3"><img src="img/secao-projetos/waca/waca-03-convite-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Convite individual</span></button></li>
                                             <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="4"><img src="img/secao-projetos/waca/waca-04-pagamentos-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Pagamentos em análise</span></button></li>
                                             <li><button type="button" class="miniatura miniatura--retrato" data-galeria-ref="waca-galeria" data-galeria-indice="5"><img src="img/secao-projetos/waca/waca-05-minha-contribuicao-mini.webp" alt="" width="300" height="649" loading="lazy" decoding="async"><span class="visually-hidden">Ampliar tela conceitual: Minha contribuição</span></button></li>
                                         </ul>
-                                        <p class="nota">Imagens demonstrativas. Dados fictícios.</p>
+                                        <p class="nota">Telas conceituais da versão original, com dados fictícios.</p>
                                     </div>
                                 </div>
 
                                 <div class="destaque-acoes">
                                     <div class="projeto-links">
-                                        <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+                                        <a href="https://github.com/GuiFurlaneti/Waca" class="btn btn-primario btn-sm" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>Backend original no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
                                     </div>
                                 </div>
                                 <details class="destaque-mais">
                                     <summary class="btn btn-secundario btn-sm destaque-mais-botao"><i class="bi bi-chevron-down" aria-hidden="true"></i><span class="destaque-mais-fechado">Ver detalhes técnicos</span><span class="destaque-mais-aberto">Ocultar detalhes técnicos</span></summary>
                                     <div class="destaque-detalhes">
                                         <div>
-                                            <h5 class="rotulo">Funcionalidades</h5>
+                                            <h5 class="rotulo">Backend original</h5>
+                                            <p>O backend tem camadas de domínio, aplicação e infraestrutura. A API em ASP.NET Core expõe autenticação e sessões. Os casos de uso de criação e listagem de vaquinhas usam EF Core e PostgreSQL na persistência.</p>
                                             <ul class="destaques destaques-colunas">
-                                                <li><i class="bi bi-collection" aria-hidden="true"></i>Criação e listagem de vaquinhas com PostgreSQL, ainda sem endpoints HTTP</li>
-                                                <li><i class="bi bi-key" aria-hidden="true"></i>Login por código temporário e consulta da sessão autenticada pela API</li>
-                                                <li><i class="bi bi-box-arrow-right" aria-hidden="true"></i>Sessões persistidas, com logout e revogação de todas as sessões</li>
-                                                <li><i class="bi bi-cash-coin" aria-hidden="true"></i>Regras de cotas e pagamentos testadas no domínio, ainda sem persistência</li>
-                                                <li><i class="bi bi-shield-lock" aria-hidden="true"></i>Proteção CSRF, limite de requisições e sessão validada a cada requisição</li>
-                                                <li><i class="bi bi-check2-square" aria-hidden="true"></i>Testes de domínio, aplicação, arquitetura, API e integração com PostgreSQL</li>
+                                                <li><i class="bi bi-box-arrow-right" aria-hidden="true"></i>Logout e revogação de sessões</li>
+                                                <li><i class="bi bi-cash-coin" aria-hidden="true"></i>Regras de cotas e pagamentos testadas no domínio</li>
+                                                <li><i class="bi bi-check2-square" aria-hidden="true"></i>Testes com xUnit e PostgreSQL via Testcontainers, executados no GitHub Actions</li>
                                             </ul>
                                         </div>
-                                        <div class="destaque-arquitetura">
-                                            <h5 class="rotulo">Arquitetura</h5>
-                                            <p>Backend em C#/.NET 10 com ASP.NET Core, organizado nas camadas Domain, Application, Infrastructure e Api. Persistência com Entity Framework Core e PostgreSQL, incluindo identidade e sessões de acesso. Testes automatizados com xUnit, Testcontainers e integração contínua pelo GitHub Actions.</p>
-                                            <ul class="tags" aria-label="Tecnologias">
-                                                <li class="tag">C#</li>
-                                                <li class="tag">.NET 10</li>
-                                                <li class="tag">ASP.NET Core</li>
-                                                <li class="tag">EF Core</li>
-                                                <li class="tag">PostgreSQL</li>
-                                                <li class="tag">xUnit</li>
-                                                <li class="tag">Testcontainers</li>
+                                        <div>
+                                            <h5 class="rotulo">Beta colaborativo</h5>
+                                            <p>A interface em React e TypeScript consome a API .NET ampliada, com dados em PostgreSQL.</p>
+                                            <ul class="destaques">
+                                                <li><i class="bi bi-collection" aria-hidden="true"></i><span><strong>Waquinhas</strong> com metas, cotas e registro de contribuições</span></li>
+                                                <li><i class="bi bi-people" aria-hidden="true"></i><span><strong>Rats</strong> para ratear despesas e acompanhar saldos do grupo</span></li>
+                                                <li><i class="bi bi-cash-coin" aria-hidden="true"></i><span><strong>Acertos</strong> para acompanhar valores a pagar e a receber, com parcelamento</span></li>
                                             </ul>
                                         </div>
                                     </div>
@@ -556,7 +551,7 @@
 
                 <!-- CURRÍCULO - HABILIDADES -->
                 <div id="habilidades" class="secao-conteudo" role="tabpanel" aria-labelledby="aba-habilidades" tabindex="0" hidden>
-                    <p class="habilidades-pratica">Experiência prática no desenvolvimento do Campin com React, Node.js/Fastify e PostgreSQL/PostGIS. No Waca, aplico C#/.NET, ASP.NET Core, EF Core e testes automatizados.</p>
+                    <p class="habilidades-pratica">Experiência prática no desenvolvimento do Campin com React, Node.js/Fastify e PostgreSQL/PostGIS. No backend original do Waca, usei C#/.NET, ASP.NET Core, EF Core e testes automatizados.</p>
                     <div class="habilidades-grid">
                         <div class="habilidades-grupo">
                             <h3 class="habilidades-titulo">Frontend</h3>
