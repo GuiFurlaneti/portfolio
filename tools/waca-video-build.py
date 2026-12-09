@@ -4,6 +4,7 @@ Execução isolada do workflow da branch, não usa banco, contas ou segredos."""
 from pathlib import Path
 import subprocess, tempfile, shutil
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from imageio_ffmpeg import get_ffmpeg_exe
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "media/waca-beta-demonstracao.mp4"
@@ -19,7 +20,7 @@ def font(size, bold=False):
     return ImageFont.truetype(BOLD if bold else FONT, size)
 
 def run(*args):
-    subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y",*map(str,args)],check=True)
+    subprocess.run([get_ffmpeg_exe(),"-hide_banner","-loglevel","error","-y",*map(str,args)],check=True)
 
 def background():
     im = Image.new("RGBA",(W,H),(247,250,248,255))
