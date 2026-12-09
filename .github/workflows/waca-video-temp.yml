@@ -19,13 +19,11 @@ jobs:
           python-version: '3.12'
       - name: Dependencies
         run: |
-          command -v ffmpeg
-          fc-match 'DejaVu Sans'
-          python -m pip install pillow
+          python -m pip install pillow imageio-ffmpeg
       - name: Render edited Waca demo
         run: |
           python tools/waca-video-build.py
-          ffprobe -v error -show_entries format=duration,size:stream=width,height,r_frame_rate -of json media/waca-beta-demonstracao.mp4
+          ls -lh media/waca-beta-demonstracao.mp4
       - name: Commit updated video to this branch
         run: |
           git config user.name "github-actions[bot]"
