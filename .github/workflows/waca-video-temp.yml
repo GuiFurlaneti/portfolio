@@ -19,8 +19,8 @@ jobs:
           python-version: '3.12'
       - name: Dependencies
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          command -v ffmpeg
+          fc-match 'DejaVu Sans'
           python -m pip install pillow
       - name: Render edited Waca demo
         run: |
