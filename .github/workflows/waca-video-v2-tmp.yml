@@ -1,0 +1,69 @@
+name: Temporary Waca V2 demo build
+on:
+  push:
+    branches:
+      - media/waca-video-v2-20261209
+permissions:
+  contents: write
+jobs:
+  render-and-commit:
+    if: "github.event.head_commit.message == 'chore(waca): iniciar renderização temporária da demo V2'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout historical footage and current portfolio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-lato
+          python3 -m pip install --break-system-packages --quiet pillow opencv-python-headless
+      - name: Rebuild from original Waca beta footage
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/waca-media
+          git show 7ceadd18975821d741f338e16eebaa8b70a2d920:media/waca-beta-demonstracao.mp4 > /tmp/waca-media/WACA-PORTFOLIO-19-demonstracao.mp4
+          cp img/secao-projetos/waca/beta/waca-beta-capa.webp /tmp/waca-media/imagegen.png
+          WACA_MEDIA_ROOT=/tmp/waca-media python3 .waca-video-tmp/make_video_v2.py
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of json /tmp/waca-media/Waca_Demonstracao_Profissional_V2.mp4
+          cp /tmp/waca-media/Waca_Demonstracao_Profissional_V2.mp4 media/waca-beta-demonstracao.mp4
+      - name: Verify media and update cache
+        run: |
+          python3 - <<'PY'
+          import subprocess,json,hashlib
+          from pathlib import Path
+          p=Path('media/waca-beta-demonstracao.mp4')
+          data=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(p)]))
+          streams=data['streams'];duration=float(data['format']['duration'])
+          assert 22.9 <= duration <= 23.1,duration
+          assert len(streams)==1,[(x['codec_type'],x['codec_name']) for x in streams]
+          assert streams[0]['codec_type']=='video'
+          assert streams[0]['width']==1920 and streams[0]['height']==1080
+          assert streams[0]['r_frame_rate']=='24/1'
+          assert p.stat().st_size<5000000,p.stat().st_size
+          html=Path('index.html')
+          s=html.read_text(encoding='utf-8')
+          old='media/waca-beta-demonstracao.mp4?v=2'
+          assert s.count(old)==2,s.count(old)
+          s=s.replace(old,'media/waca-beta-demonstracao.mp4?v=3')
+          assert s.count('22 segundos, sem áudio, com dados fictícios.')==1
+          s=s.replace('22 segundos, sem áudio, com dados fictícios.','23 segundos, sem áudio, com dados fictícios.')
+          html.write_text(s,encoding='utf-8')
+          print('SHA256',hashlib.sha256(p.read_bytes()).hexdigest())
+          print('FINAL',p.stat().st_size,'bytes',duration,'s')
+          PY
+      - name: Commit only approved media and HTML; remove temporary tooling
+        run: |
+          set -euo pipefail
+          rm -rf .waca-video-tmp
+          rm -f .github/workflows/waca-video-v2-tmp.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --check
+          git diff --cached --name-only
+          git commit -m "feat(portfolio): substituir demo Waca por edição V2"
+          git push origin HEAD:media/waca-video-v2-20261209
