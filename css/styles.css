@@ -1568,15 +1568,6 @@ body.light-mode .waca-logo-escuro { display: none; }
 }
 .campin-video-nota { margin: 0; padding: 0.75rem 1.2rem 1rem; color: #b4bec9; font-size: 0.8rem; }
 
-#waca-video-dialog {
-  /* A largura acompanha o limite de altura do vídeo e as duas bordas do modal. */
-  width: min(96vw, 640px, calc(72dvh * 9 / 11 + 2px));
-}
-#waca-video-dialog video {
-  aspect-ratio: 9 / 11;
-  object-fit: contain;
-}
-
 /* 13. LIGHTBOX (sempre escuro, independente do tema)
    ------------------------------------------------------------------------ */
 body.lightbox-travado { overflow: hidden; }
