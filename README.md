@@ -1,6 +1,6 @@
 # Portfólio — Guilherme Furlaneti
 
-Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com experiência prática em **React, Node.js/Fastify e PostgreSQL**. Guilherme desenvolveu o **backend original do Waca em C#/.NET**, com arquitetura em camadas, autenticação, persistência e testes automatizados. O site reúne apresentação, projetos, currículo e contatos.
+Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com experiência prática em **React, Node.js/Fastify e PostgreSQL**. Sua experiência com **C#/.NET, ASP.NET Core, EF Core e testes automatizados** inclui o desenvolvimento colaborativo do Waca. O site reúne apresentação, projetos, currículo e contatos.
 
 **Site publicado:** [guifurlaneti.github.io/portfolio](https://guifurlaneti.github.io/portfolio/)
 
@@ -16,8 +16,8 @@ Portfólio pessoal de **Guilherme Furlaneti**, desenvolvedor full stack com expe
 - **Sobre:** formação, objetivo profissional e contexto do trabalho atual.
 - **Projetos principais:**
   - **Campin:** plataforma de gestão operacional com React, Node.js/Fastify e PostgreSQL/PostGIS. Galeria com 5 telas demonstrativas (dashboard, campanhas, evidências e mapa, relatórios e interfaces móveis). O código é privado; o card leva ao [showcase público](https://github.com/GuiFurlaneti/ShowcaseCampin) e ao case técnico em PDF hospedado nele.
-  - **Waca:** gestão de fundos coletivos. Guilherme criou a arquitetura e o [backend original em C#/.NET](https://github.com/GuiFurlaneti/Waca). Leandro Sampaio deu continuidade ao beta fechado, com interface React/TypeScript, ampliação da API e evolução de **Vaquinha**, **Rateio** e **Acertos**.
-    A galeria e o vídeo usam capturas de uma versão anterior do beta, com dados fictícios e rótulos da época. O código do beta permanece privado. O [showcase documental](https://github.com/GuiFurlaneti/ShowcaseWaca) e o [case técnico em PDF](https://github.com/GuiFurlaneti/ShowcaseWaca/blob/main/docs/Waca_Case_Tecnico_Publico.pdf) registram a arquitetura, os créditos e as evidências técnicas.
+  - **Waca:** gestão de fundos coletivos. Aplicação web desenvolvida de forma colaborativa para organizar arrecadações, dividir despesas e acompanhar compromissos nos modos **Vaquinha**, **Rateio** e **Acertos**. Usa React, TypeScript, C#/.NET e PostgreSQL, com acesso em beta fechado.
+    A galeria e o vídeo usam capturas demonstrativas do Waca com dados fictícios. O código da aplicação permanece privado. O [showcase documental](https://github.com/GuiFurlaneti/ShowcaseWaca) e o [case técnico em PDF](https://github.com/GuiFurlaneti/ShowcaseWaca/blob/main/docs/Waca_Case_Tecnico_Publico.pdf) apresentam as funcionalidades, a arquitetura e as evidências técnicas.
 - **Outros projetos:**
   - **Classe Eventos:** site institucional comercial, com pedido de orçamento enviado pelo WhatsApp.
   - **To-do App:** projeto pessoal de aprendizado em React, com dados salvos no navegador.
